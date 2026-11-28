@@ -4,6 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -31,8 +32,23 @@ jobs:
         run: python Kumpulan-Key/rekap-pemenang/check_publication.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
+        id: pages_artifact
         with:
           path: Salin-Kode-Nusuk
+      - name: Wait for the Pages artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PAGES_ARTIFACT_ID: ${{ steps.pages_artifact.outputs.artifact_id }}
+        run: |
+          for attempt in {1..6}; do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" \
+              --jq ".artifacts[] | select(.id == $PAGES_ARTIFACT_ID) | .name" | grep -qx github-pages; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 6 ]; then sleep 5; fi
+          done
+          echo "Pages artifact is not visible after upload."
+          exit 1
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
