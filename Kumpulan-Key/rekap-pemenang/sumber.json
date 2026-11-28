@@ -10,9 +10,18 @@
     "537812.jpg": "3c873b50bfce6d5d545537ccc4f04749235ea65cc52d98156f22535a7f7ae348",
     "539888.jpg": "c5ded836a75c7fa03209e7408db19a0cf660926c73bea27d986841f9a6861936",
     "542037.jpg": "2335706f2d2ab6e0c79605989ac984989820c76669f0eb8f7acffd37b0ca7467",
-    "544660.jpg": "0a0419291280b389fd3944f11fc54fcb8d27bab671eac44d47777389e48e7dc5"
+    "544660.jpg": "0a0419291280b389fd3944f11fc54fcb8d27bab671eac44d47777389e48e7dc5",
+    "546480.jpg": "a7098a43888f5e5064124efb18a2a5130969a29317f1c49911895ae95d037287",
+    "548553.jpg": "5fa72deae1cb1fadde69cdb60ca063662465343d4b25a59615120c04bbf59968",
+    "550461.jpg": "f2c616663993a40eb75481ed9dab672968f9607e1efc11ef71b7839f2470cf29",
+    "552694.jpg": "fc0b5476671fa885bad90316307d382a7d14dc6fe3a8db7424cb0a6bebc82067",
+    "554513.jpg": "31edb488245bf3509cc98f0af9972fff019f2dfb361ec08f6e9836e97a2b1088",
+    "556876.jpg": "1a833155cbc9508acc107747bd613ff1f959a5650b3fbeb8cfef83ef95e25685",
+    "560097.jpg": "f06302083d83617acaea0f6ace9aaa9dcb6ba2a193bc6b034f4e9a3c965c1509",
+    "562878.jpg": "eeafe4523e8af5c2db818b6b274fce90df29971f5c3f14020f63114681cd94da",
+    "564641.jpg": "e4f82e689af688ec24f58bc7db6b93bdff40cda79cc1a8bf460c3f95c30c81ed"
   },
-  "new_source_cards": 99,
+  "new_source_cards": 198,
   "excluded": "Featured winner at the top duplicates list card 11, so it is not counted again. Names are omitted. Country values are app labels, not independently verified nationality.",
   "date_11_basis": "Yesterday on screenshot captured 12 November 2026, consistent with the user request.",
   "date_12_basis": "Yesterday on screenshot captured 13 November 2026 at 01:23 WIB, consistent with the user request for 12 November.",
@@ -32,5 +41,45 @@
   "date_17_basis": "Yesterday label on Today tab; user request for 17 November; screenshot received 18 November 2026",
   "audit_17": "../Rekap-Pemenang/Audit-Naoki-20261118/AUDIT-UPDATE-17-NOV.md (outside repository; source evidence retained unchanged)",
   "date_18_basis": "Yesterday label on Today tab; user request for 18 November",
-  "audit_18": "../Rekap-Pemenang/Audit-Naoki-20261119/AUDIT-UPDATE-18-NOV.md (outside repository; source evidence retained unchanged)"
+  "audit_18": "../Rekap-Pemenang/Audit-Naoki-20261119/AUDIT-UPDATE-18-NOV.md (outside repository; source evidence retained unchanged)",
+  "flag_JO": {
+    "url": "https://flagcdn.com/w160/jo.png",
+    "sha256": "ea50e4ea5efeebb81329acd91c0bc3e3f6103b54da080ca8be5ba6d013db4de1"
+  },
+  "flag_PS": {
+    "url": "https://flagcdn.com/w160/ps.png",
+    "sha256": "56f8f5cb9315e1ddd045170ef6821c33c58d101282aa5db331313818232b1e62"
+  },
+  "date_19_basis": "Yesterday label on Today tab, assigned to 19 November by the user request",
+  "audit_19": "OpenBot channel attachment 1c33b163-c671-479c-b2c6-f893706baff0 (546480.jpg). Card order and prize labels verified visually.",
+  "flag_DZ": {
+    "url": "https://flagcdn.com/w160/dz.png",
+    "sha256": "d61470cba0d7a0c91b450d3a039054abb8fccd0dd955bccc710bed2d02a705be"
+  },
+  "date_20_basis": "Yesterday label on Today tab, assigned to 20 November by the user request",
+  "audit_20": "OpenBot channel attachment 3fa723ec-fd15-4acb-94aa-f943f3902c26 (548553.jpg). Card order and prize labels verified visually.",
+  "unknown_country_code": "XX represents the app label Unknown and has no flag.",
+  "flag_NE": {
+    "url": "https://flagcdn.com/w160/ne.png",
+    "sha256": "f0e602e4ed2d6d48d6dbbffa26104f69a912e1622652e5f3ca86f7c855fb1cb7"
+  },
+  "date_21_basis": "Yesterday label on Today tab, assigned to 21 November by the user request",
+  "audit_21": "OpenBot channel attachment 36fb5412-290e-4a0b-80b7-c22631fa5069 (550461.jpg). Card order and prize labels verified visually.",
+  "flag_LB": {
+    "url": "https://flagcdn.com/w160/lb.png",
+    "sha256": "0432f530c37848cebf5790b907c79613024f0295d984a49a91c8d93840697880"
+  },
+  "date_22_basis": "Yesterday label on Today tab, assigned to 22 November by the user request",
+  "audit_22": "OpenBot channel attachment d5d973e2-3fec-44f8-bdfd-5c0385f78822 (552694.jpg). Card order and prize labels verified visually.",
+  "date_23_basis": "Yesterday label on Today tab, assigned to 23 November by the user request",
+  "audit_23": "OpenBot channel attachment 554513.jpg. Card order and prize labels verified visually.",
+  "date_24_basis": "Yesterday label on Today tab, assigned to 24 November by user request",
+  "audit_24": "556876.jpg, 11 list cards checked visually; featured Umrah duplicates card 11.",
+  "date_25_basis": "Yesterday label, date assigned by user",
+  "audit_25": "11 unique list cards; duplicated Egypt text and featured Umrah counted once",
+  "date_26_basis": "Yesterday label on Today tab, assigned to 26 November by user request",
+  "audit_26": "11 list cards checked visually; featured Umrah duplicates card 11",
+  "date_27_basis": "Yesterday label on Today tab, assigned to 27 November by user request",
+  "audit_27": "11 list cards checked visually; featured Umrah duplicates card 11",
+  "flag_US": "Illustrated locally: 13 stripes and 50 stars"
 }

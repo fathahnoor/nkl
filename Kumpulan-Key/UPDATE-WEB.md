@@ -1,5 +1,97 @@
 # Overnight web updater
 
+## Publishing each winner recap
+
+For each verified recap update, update the web and offline ZIP together, then
+run `python Kumpulan-Key/rekap-pemenang/check_publication.py`. Commit and push the
+recap to `main` using `fathahnoor`. The Pages workflow checks the latest dataset,
+HTML, chart and ZIP before deployment, then compares the public HTML and chart
+with the files from the commit. Report the update as published once that run
+succeeds. Report any failed push or deployment as pending publication.
+
+Takumi consolidated the 19-27 November updates for publication in this pass.
+The previous successful Pages run corresponds to the 18 November recap.
+The replacement covers 297 cards, with 27 Umrah and 270 Zamzam cards and teal
+highlights for Indonesia. Entries below record the status at the time of each
+local update.
+
+
+## Winner recap through 22 November 2026
+
+Owner Takumi. Local integration verified at 2026-11-23T08:19+07:00.
+Source: OpenBot attachment 552694.jpg. The cards show Yesterday on the
+Today tab. The user request identifies the date as 22 November.
+The source manifest records the screenshot hash.
+
+The dataset `rekap-pemenang/kartu-01-22-nov2026.json` contains 242 unique list cards
+(220 Zamzam and 22 Umrah), including all 231 prior records. IDs 232-242
+add 10 Zamzam cards (Pakistan 4, Saudi Arabia 2, Bangladesh 1, India 1,
+Morocco 1 and Lebanon 1) and one Umrah card (Egypt). The featured Umrah
+repeats the last list card and is counted once. The dataset omits names.
+Country labels come from the app. Prize receipt is unverified.
+
+The 682 chart cells match the dataset and sum to 242. The 2888 x 3612
+PNG and one-page PDF were checked visually. The local HTML summary
+and image links were checked from the file. All 31 ZIP entries match
+the web folder byte-for-byte. This update is local.
+
+## Winner recap through 21 November 2026
+
+Owner Takumi. Local integration verified at 2026-11-22T07:56+07:00.
+Source: OpenBot attachment 550461.jpg. The cards show Yesterday on the
+Today tab. The user request identifies the date as 21 November.
+The screenshot hash is recorded in the source manifest.
+
+The dataset `rekap-pemenang/kartu-01-21-nov2026.json` contains 231 unique list cards
+(210 Zamzam and 21 Umrah), including all 220 prior records. IDs 221-231
+add 10 Zamzam cards (Egypt 2, Pakistan 2, India 2, Jordan 1, Niger 1,
+Indonesia 1 and Bangladesh 1) and one Umrah card (Jordan). The featured
+Umrah repeats the last list card and is counted once. The dataset omits
+names. Country labels come from the app. Prize receipt is unverified.
+
+The 630 chart cells match the dataset and sum to 231. The 2784 x 3528
+PNG and one-page PDF were checked visually. The local HTML summary
+and image references were checked from the file. All 30 ZIP entries
+match the web folder byte-for-byte. This update is local.
+
+## Winner recap through 20 November 2026
+
+Owner Takumi. Local integration verified at 2026-11-21T08:35+07:00.
+Source: OpenBot attachment 548553.jpg. The cards say Yesterday on the
+Today tab. The user request identifies the date as 20 November.
+The original screenshot hash is recorded in the source manifest.
+
+The dataset file rekap-pemenang/kartu-01-20-nov2026.json contains 220 unique list
+cards (200 Zamzam and 20 Umrah), including all 209 prior records.
+IDs 210-220 add 10 Zamzam cards (Egypt 4, India 2, Pakistan 1, Yemen 1,
+Sudan 1 and Unknown 1) and one Umrah card (Algeria). The featured
+Umrah repeats card 11 and is counted once. The dataset omits names.
+The chart shows Unknown without a flag. Prize receipt is unverified.
+
+The 560 chart cells match the dataset and sum to 220. The 2680 x 3360 PNG
+and one-page PDF were checked visually. The local HTML summary and image
+references were checked from the file. All 29 ZIP entries match the local
+web folder byte-for-byte. This update is local.
+
+## Winner recap through 19 November 2026
+
+Owner Takumi. Local integration verified at 2026-11-20T05:33+07:00.
+Source: OpenBot attachment 546480.jpg. Its SHA-256 is in
+`rekap-pemenang/sumber.json`. The cards say Yesterday on the Today tab.
+The user request identifies the date as 19 November.
+
+The dataset `rekap-pemenang/kartu-01-19-nov2026.json` contains 209 unique
+list cards, with 190 Zamzam and 19 Umrah. The 198 previous records are
+preserved. IDs 199-209 add 10 Zamzam cards (Egypt 3, Yemen 2, Pakistan 2,
+Jordan 1, Palestine 1 and India 1) and one Umrah card (Indonesia).
+The featured Umrah repeats card 11 and is counted once. The dataset omits
+names. Country labels come from the app. Prize receipt is unverified.
+
+The 494 chart cells match the dataset and sum to 209. The 2576 x 3192 PNG
+and one-page PDF were visually checked. The local HTML has the updated
+summary and PNG links. All 28 ZIP entries match the local web folder
+byte-for-byte. GitHub Pages publication awaits explicit authorization.
+
 ## Winner recap through 18 November 2026
 
 Owner: Takumi. Integrated on 19 November from unchanged evidence at
@@ -184,3 +276,21 @@ The local page was read in BrowserOS neo. Source screenshot and all audit
 files retain their original SHA-256 hashes. No test suite was run, as requested;
 the publication commit uses `[data-only]` to skip the CI test step.
 Publication and live verification are reported with the resulting commit.
+
+## Winner recap through 24 November 2026
+
+Updated locally from the 23 November draft and screenshot 556876.jpg: 264 unique cards, 240 Zamzam and 24 Umrah. The featured card duplicates list card 11. Country labels are from the app. No publication.
+
+## Winner recap through 25 November 2026
+
+Updated locally from screenshot 560097.jpg: 275 unique cards, 250 Zamzam and 25 Umrah. The repeated Egypt prize line and featured Umrah card are each counted once. ZIP checked against 34 web files. No publication.
+
+## Winner recap through 26 November 2026
+
+Updated locally from screenshot 562878.jpg: 286 unique cards, 260 Zamzam and 26 Umrah. The featured Umrah card duplicates list card 11 and is counted once. ZIP checked against 35 web files. No publication.
+
+Indonesia rows in both charts highlighted in teal; data unchanged. PNG, PDF, local web image and offline ZIP refreshed. No publication.
+
+## Winner recap through 27 November 2026
+
+Updated locally from screenshot 564641.jpg: 297 unique cards, 270 Zamzam and 27 Umrah. The featured Umrah card duplicates list card 11 and is counted once. Indonesia row highlight retained. ZIP checked against 36 web files. No publication.

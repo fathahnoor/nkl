@@ -27,6 +27,8 @@ jobs:
       - name: Test updater and stored progress
         if: ${{ !contains(github.event.head_commit.message, '[data-only]') }}
         run: python Kumpulan-Key/test_update_web_malam.py
+      - name: Check latest winner recap
+        run: python Kumpulan-Key/rekap-pemenang/check_publication.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -34,3 +36,7 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify published winner recap
+        env:
+          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+        run: python Kumpulan-Key/rekap-pemenang/check_publication.py --live "$PAGES_URL" --attempts 6

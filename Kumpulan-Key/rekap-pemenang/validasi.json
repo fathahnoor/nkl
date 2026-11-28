@@ -1,20 +1,23 @@
 {
-  "source": "kartu-01-18-nov2026.json",
-  "source_sha256": "edd0c22f72e0cb969a7aab4134224b3cb9698e71d61869ba62e48b76370aa0e2",
-  "rows": 198,
-  "unique_source_cards": 198,
+  "source": "kartu-01-27-nov2026.json",
+  "source_sha256": "c533e7ba329f4a8f4f99d9a9e04e663a152795f81a187da4a60f335e833bfb29",
+  "rows": 297,
+  "unique_source_cards": 297,
   "totals": {
-    "zamzam": 180,
-    "umrah": 18
+    "zamzam": 270,
+    "umrah": 27
   },
   "umrah_country_totals": {
-    "EG": 5,
-    "IN": 1,
     "SN": 1,
-    "BD": 4,
-    "SY": 1,
     "PK": 4,
-    "ID": 1,
+    "DZ": 2,
+    "BD": 4,
+    "NG": 1,
+    "SY": 1,
+    "IN": 1,
+    "EG": 8,
+    "JO": 1,
+    "ID": 3,
     "MA": 1
   },
   "daily": {
@@ -89,15 +92,51 @@
     "2026-11-18": {
       "umrah": 1,
       "zamzam": 10
+    },
+    "2026-11-19": {
+      "umrah": 1,
+      "zamzam": 10
+    },
+    "2026-11-20": {
+      "umrah": 1,
+      "zamzam": 10
+    },
+    "2026-11-21": {
+      "umrah": 1,
+      "zamzam": 10
+    },
+    "2026-11-22": {
+      "umrah": 1,
+      "zamzam": 10
+    },
+    "2026-11-23": {
+      "umrah": 1,
+      "zamzam": 10
+    },
+    "2026-11-24": {
+      "umrah": 1,
+      "zamzam": 10
+    },
+    "2026-11-25": {
+      "umrah": 1,
+      "zamzam": 10
+    },
+    "2026-11-26": {
+      "umrah": 1,
+      "zamzam": 10
+    },
+    "2026-11-27": {
+      "umrah": 1,
+      "zamzam": 10
     }
   },
-  "rendered_cells": 432,
-  "rendered_total": 198,
-  "flag_assets_source": "Prior chart assets retained; SN binary PNG from https://flagcdn.com/w160/sn.png retrieved 15 November 2026",
+  "rendered_cells": 918,
+  "rendered_total": 297,
+  "flag_assets_source": "Prior chart assets retained. The LB flag source and hash are recorded in sumber.json. Unknown has no flag.",
   "source_unchanged": true,
-  "chart": "Pemenang-Nusuk-01-18-November-2026-NKL.png",
-  "chart_sha256": "5390b5e1d6e7261aaaddd0f3736322f40ccea7d93a02fbdc78d3cfdb9ba32e8a",
-  "scope": "Baseline audit99 retained; 88 previously appended cards retained; 11 audited cards for 18 November appended from Audit-Naoki-20261119.",
+  "chart": "Pemenang-Nusuk-01-27-November-2026-NKL.png",
+  "chart_sha256": "738eda12c66155d641f5ece7f3989cce4e54923eb9971986d653604692d7fee8",
+  "scope": "Baseline audit99 retained; 187 previously appended cards retained. 11 cards for 27 November verified against 564641.jpg.",
   "theme": "NKL dark navy, teal and lime",
   "palette": [
     "#172c3c",
@@ -106,28 +145,35 @@
     "#45f4e5",
     "#d6ff58"
   ],
-  "zamzam_country_rows": 16,
+  "zamzam_country_rows": 23,
   "zamzam_country_codes": [
     "EG",
     "PK",
-    "BD",
-    "SA",
     "IN",
+    "SA",
+    "BD",
     "ID",
+    "YE",
     "MA",
     "SD",
-    "YE",
+    "JO",
     "AF",
     "LK",
     "SN",
     "SY",
+    "BJ",
     "GB",
+    "LB",
+    "NE",
     "PH",
-    "TD"
+    "PS",
+    "TD",
+    "US",
+    "XX"
   ],
   "footer": "Sumber: Aplikasi Nusuk",
   "image_dimensions": [
-    2472,
-    3024
+    3408,
+    3868
   ]
 }
