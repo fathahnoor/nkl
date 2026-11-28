@@ -19,9 +19,10 @@
     "556876.jpg": "1a833155cbc9508acc107747bd613ff1f959a5650b3fbeb8cfef83ef95e25685",
     "560097.jpg": "f06302083d83617acaea0f6ace9aaa9dcb6ba2a193bc6b034f4e9a3c965c1509",
     "562878.jpg": "eeafe4523e8af5c2db818b6b274fce90df29971f5c3f14020f63114681cd94da",
-    "564641.jpg": "e4f82e689af688ec24f58bc7db6b93bdff40cda79cc1a8bf460c3f95c30c81ed"
+    "564641.jpg": "e4f82e689af688ec24f58bc7db6b93bdff40cda79cc1a8bf460c3f95c30c81ed",
+    "567250.jpg": "61cc0692f8ad44c79e40fe425b6b6f9cb41ea9fd47778910932c9468c0c1a43e"
   },
-  "new_source_cards": 198,
+  "new_source_cards": 209,
   "excluded": "Featured winner at the top duplicates list card 11, so it is not counted again. Names are omitted. Country values are app labels, not independently verified nationality.",
   "date_11_basis": "Yesterday on screenshot captured 12 November 2026, consistent with the user request.",
   "date_12_basis": "Yesterday on screenshot captured 13 November 2026 at 01:23 WIB, consistent with the user request for 12 November.",
@@ -81,5 +82,7 @@
   "audit_26": "11 list cards checked visually; featured Umrah duplicates card 11",
   "date_27_basis": "Yesterday label on Today tab, assigned to 27 November by user request",
   "audit_27": "11 list cards checked visually; featured Umrah duplicates card 11",
-  "flag_US": "Illustrated locally: 13 stripes and 50 stars"
+  "flag_US": "Illustrated locally: 13 stripes and 50 stars",
+  "date_28_basis": "Yesterday label on Today tab, assigned to 28 November by user request",
+  "audit_28": "OpenBot channel attachment d1b48757-3a2b-4af9-a233-e7a7c0f6d681 (567250.jpg). 11 list cards verified visually; the featured Umrah and partially repeated card at the screenshot seam both duplicate list card 11."
 }
