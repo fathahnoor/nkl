@@ -9,6 +9,12 @@ HTML, chart and ZIP before deployment, then compares the public HTML and chart
 with the files from the commit. Report the update as published once that run
 succeeds. Report any failed push or deployment as pending publication.
 
+Within each prize, sort country rows by total winners, then by latest win
+date, both descending. Compare country codes alphabetically if both values
+match. The publication check reads the chart CSV and derives the expected
+order from the dataset. The old 29 November order failed this check because
+Bangladesh appeared before Indonesia despite a less recent Umrah win.
+
 Takumi consolidated the 19-27 November updates for publication in this pass.
 The previous successful Pages run corresponds to the 18 November recap.
 The replacement covers 297 cards, with 27 Umrah and 270 Zamzam cards and teal

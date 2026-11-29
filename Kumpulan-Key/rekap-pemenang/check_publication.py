@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter
+import csv
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -18,6 +19,29 @@ ROOT = RECAP.parents[1]
 WEB = ROOT / "Salin-Kode-Nusuk"
 
 
+def check_country_order(rows):
+    with (RECAP / "agregat-grafik.csv").open(encoding="utf-8-sig", newline="") as file:
+        chart_rows = list(csv.DictReader(file))
+
+    for prize in ("umrah", "zamzam"):
+        dates_by_country = {}
+        for row in rows:
+            category = "umrah" if "umrah" in row["prize"].lower() else "zamzam"
+            if category == prize:
+                dates_by_country.setdefault(row["code"], []).append(row["date"])
+        expected = sorted(dates_by_country, key=lambda code: (
+            -len(dates_by_country[code]), -int(max(dates_by_country[code])[-2:]), code
+        ))
+        actual = list(dict.fromkeys(
+            row["kode_negara"] for row in chart_rows if row["hadiah"] == prize
+        ))
+        if actual != expected:
+            raise ValueError(
+                f"{prize.capitalize()} countries are out of order. "
+                f"Expected {', '.join(expected)}, got {', '.join(actual)}"
+            )
+
+
 def check_local():
     dataset = max(RECAP.glob("kartu-01-??-nov2026.json"))
     day = int(dataset.name.split("-")[2])
@@ -31,6 +55,8 @@ def check_local():
     ):
         raise ValueError("Chart metadata does not match the latest dataset")
 
+    check_country_order(rows)
+
     chart = dataset.stem.replace("kartu-", "rekap-pemenang-", 1) + "-nkl.png"
     chart_bytes = (WEB / chart).read_bytes()
     if sha256(chart_bytes).hexdigest() != metadata["chart_sha256"]:
@@ -43,9 +69,11 @@ def check_local():
         f"Rekap 1-{day} November 2026: {counts['umrah']} pemenang Umrah dan "
         f"{counts['zamzam']} pemenang Zamzam ({len(rows)} kartu)."
     )
-    if not section or any(field not in section[1] for field in (
-        summary, f'src="{chart}"', f'href="{chart}"',
-    )):
+    versioned_chart = f"{chart}?v={metadata['chart_sha256'][:12]}"
+    if not section or summary not in section[1] or not any(
+        all(f'{attr}="{url}"' in section[1] for attr in ("src", "href"))
+        for url in (chart, versioned_chart)
+    ):
         raise ValueError(f"Web recap does not match {dataset.name}")
 
     with ZipFile(ROOT / "Salin-Kode-Nusuk.zip") as archive:

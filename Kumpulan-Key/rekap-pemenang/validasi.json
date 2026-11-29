@@ -8,17 +8,17 @@
     "umrah": 29
   },
   "umrah_country_totals": {
-    "NG": 1,
-    "MA": 1,
-    "ID": 4,
     "EG": 8,
-    "SY": 1,
     "PK": 5,
-    "DZ": 2,
+    "ID": 4,
     "BD": 4,
-    "SN": 1,
+    "DZ": 2,
+    "NG": 1,
     "JO": 1,
-    "IN": 1
+    "SN": 1,
+    "IN": 1,
+    "MA": 1,
+    "SY": 1
   },
   "daily": {
     "2026-11-01": {
@@ -143,7 +143,7 @@
   "flag_assets_source": "Prior chart assets retained. The LB flag source and hash are recorded in sumber.json. Unknown has no flag.",
   "source_unchanged": true,
   "chart": "Pemenang-Nusuk-01-29-November-2026-NKL.png",
-  "chart_sha256": "db881e4255d7297dea9fae433fddfea0a8e05f696fafad2140517db39c0646a8",
+  "chart_sha256": "52221d001edc7a0375f38d4bf3f7c388fcb479bf137104af641411b17c00cc91",
   "scope": "Baseline audit99 retained; 209 previously appended cards retained. 11 cards for 29 November verified against 569272.jpg.",
   "theme": "NKL dark navy, teal and lime",
   "palette": [
@@ -160,24 +160,24 @@
     "IN",
     "SA",
     "BD",
-    "ID",
     "YE",
     "SD",
     "MA",
+    "ID",
     "JO",
-    "AF",
     "LK",
-    "SN",
-    "SY",
+    "AF",
+    "US",
     "BJ",
-    "GB",
     "LB",
     "NE",
-    "PH",
+    "XX",
     "PS",
+    "SY",
+    "SN",
     "TD",
-    "US",
-    "XX"
+    "PH",
+    "GB"
   ],
   "footer": "Sumber: Aplikasi Nusuk",
   "image_dimensions": [

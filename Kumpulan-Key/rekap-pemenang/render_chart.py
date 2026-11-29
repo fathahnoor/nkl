@@ -30,11 +30,24 @@ assert {c:counts['zamzam',c,8] for c in ['IN','EG','SA','PK','BD']}=={'IN':2,'EG
 for day,expected in [(10,{'PK':3,'EG':2,'BD':1,'YE':1,'PH':1,'IN':1,'AF':1}),(11,{'EG':4,'PK':3,'BD':2,'TD':1}),(12,{'PK':5,'EG':3,'BD':1,'SD':1}),(13,{'EG':4,'ID':1,'LK':1,'MA':1,'BD':1,'SA':1,'PK':1}),(14,{'EG':3,'PK':3,'IN':2,'SN':1,'SA':1}),(15,{'IN':1,'SA':2,'EG':3,'SY':1,'BD':2,'PK':1}),(16,{'PK':3,'SD':1,'EG':2,'IN':1,'SA':1,'BD':2}),(17,{'PK':4,'SD':1,'ID':1,'IN':1,'MA':1,'BD':1,'EG':1}),(18,{'EG':6,'PK':1,'MA':1,'YE':1,'IN':1}),(19,{'EG':3,'YE':2,'PK':2,'JO':1,'PS':1,'IN':1}),(20,{'PK':1,'EG':4,'IN':2,'XX':1,'YE':1,'SD':1}),(21,{'EG':2,'PK':2,'JO':1,'NE':1,'ID':1,'BD':1,'IN':2}),(22,{'BD':1,'SA':2,'PK':4,'IN':1,'MA':1,'LB':1}),(23,{'IN':3,'EG':4,'PK':3}),(24,{'SA':2,'EG':6,'PK':1,'BD':1}),(25,{'SA':3,'IN':3,'ID':1,'PK':2,'EG':1}),(26,{'PK':5,'BD':1,'BJ':1,'EG':2,'YE':1}),(27,{'US':1,'EG':2,'SA':4,'IN':2,'PK':1}),(28,{'EG':5,'IN':2,'PK':1,'YE':1,'SD':1}),(29,{'PK':4,'EG':3,'MA':1,'SA':1,'SD':1})]:
     assert {c:n for (p,c,d),n in counts.items() if p=='zamzam' and d==day}==expected
 assert counts['umrah','BD',10]==1 and counts['umrah','PK',11]==1 and counts['umrah','IN',12]==1 and counts['umrah','BD',13]==1 and counts['umrah','PK',14]==1 and counts['umrah','ID',15]==1 and counts['umrah','SN',16]==1 and counts['umrah','EG',17]==1 and counts['umrah','EG',18]==1 and counts['umrah','ID',19]==1 and counts['umrah','DZ',20]==1 and counts['umrah','JO',21]==1 and counts['umrah','EG',22]==1 and counts['umrah','EG',23]==1 and counts['umrah','ID',24]==1 and counts['umrah','NG',25]==1 and counts['umrah','DZ',26]==1 and counts['umrah','EG',27]==1 and counts['umrah','PK',28]==1 and counts['umrah','ID',29]==1
-codes=sorted({r['code'] for r in rows},key=lambda c:(-sum(r['code']==c for r in rows),c))
+codes = sorted({r['code'] for r in rows})
+country_totals = Counter()
+last_win = {}
+for (category, code, day), count in counts.items():
+    country_totals[category, code] += count
+    last_win[category, code] = max(day, last_win.get((category, code), 0))
+
+ranked_countries = {
+    category: sorted(
+        (code for code in codes if country_totals[category, code]),
+        key=lambda code: (-country_totals[category, code], -last_win[category, code], code),
+    )
+    for category in ('umrah', 'zamzam')
+}
 flags_path=root/'flag-assets.json'
 flags={r['code'].upper():Image.open(BytesIO(base64.b64decode(r['data']))).convert('RGBA') for r in json.loads(flags_path.read_text())}
 assert set(codes)-{'XX'}<=set(flags)
-zamzam_codes=[c for c in codes if sum(counts['zamzam',c,d] for d in range(1,30))>0]
+zamzam_codes = ranked_countries['zamzam']
 assert len(zamzam_codes)==23 and {'JO','PS','MA','SY','XX','NE','LB'} <= set(zamzam_codes)
 S=2; W,H=1808,1934
 elements = []
@@ -64,7 +77,7 @@ text(48,75,'Pemenang per negara | 1-29 November 2026',21,fill='#a8bdd2')
 X,STEP,SIZE=204,52,36
 rendered=[]
 for p,title,top in [('umrah','Umrah',132),('zamzam','Zamzam',768)]:
-    countries=sorted([c for c in codes if umrah[c]>0],key=lambda c:(-umrah[c],c)) if p=='umrah' else zamzam_codes
+    countries = ranked_countries[p]
     text(48,top,title,28,True,fill='#45f4e5')
     text(W-48,top,f'{totals[p]} pemenang',20,True,fill='#d6ff58',anchor='ra')
     text(48,top+50,'Negara',16,fill='#a8bdd2')
@@ -84,7 +97,7 @@ for p,title,top in [('umrah','Umrah',132),('zamzam','Zamzam',768)]:
                 f'xlink:href="data:image/png;base64,{uri}" />'
             )
         text(108,y+3,'Unknown' if c=='XX' else c,18 if c=='XX' else 21,True)
-        text(W-48,y+3,str(sum(counts[p,c,d] for d in range(1,30))),21,True,anchor='ra')
+        text(W-48,y+3,str(country_totals[p, c]),21,True,anchor='ra')
         for d in range(1,30):
             n=counts[p,c,d];x=X+(d-1)*STEP
             rendered.append({'hadiah':p,'kode_negara':c,'tanggal':f'2026-11-{d:02}','jumlah':n})
@@ -107,7 +120,8 @@ svg = (
     f'aria-labelledby="{slug}-title {slug}-desc">\n'
     f'<title id="{slug}-title">Pemenang Nusuk Challenge, 1-29 November 2026</title>\n'
     f'<desc id="{slug}-desc">Jumlah pemenang Umrah dan Zamzam per tanggal dan negara, '
-    f'dengan garis teal pada baris Indonesia di kedua grafik.</desc>\n'
+    f'diurutkan menurut total dan tanggal kemenangan terakhir. '
+    f'Garis teal menandai baris Indonesia di kedua grafik.</desc>\n'
     + '\n'.join(elements) + '\n</svg>'
 )
 (out / f'{stem}.html').write_text(
@@ -132,7 +146,7 @@ with fitz.open(pdf_path) as pdf:
 
 with (out/'agregat-grafik.csv').open('w',encoding='utf-8-sig',newline='') as f:
     writer=csv.DictWriter(f,fieldnames=['hadiah','kode_negara','tanggal','jumlah'],lineterminator='\n');writer.writeheader();writer.writerows(rendered)
-validation={'source':source.name,'source_sha256':source_hash,'rows':len(rows),'unique_source_cards':319,'totals':dict(totals),'umrah_country_totals':dict(+umrah),'daily':{f'2026-11-{d:02}':{p:sum(counts[p,c,d] for c in codes) for p in ['umrah','zamzam']} for d in range(1,30)},'rendered_cells':len(rendered),'rendered_total':sum(r['jumlah'] for r in rendered),'flag_assets_source':'Prior chart assets retained. The LB flag source and hash are recorded in sumber.json. Unknown has no flag.','source_unchanged':source_hash==hashlib.sha256(source.read_bytes()).hexdigest(),'chart':f'{stem}.png','chart_sha256':hashlib.sha256((out/f'{stem}.png').read_bytes()).hexdigest(),'scope':'Baseline audit99 retained; 209 previously appended cards retained. 11 cards for 29 November verified against 569272.jpg.'}
+validation={'source':source.name,'source_sha256':source_hash,'rows':len(rows),'unique_source_cards':319,'totals':dict(totals),'umrah_country_totals':{code: umrah[code] for code in ranked_countries['umrah']},'daily':{f'2026-11-{d:02}':{p:sum(counts[p,c,d] for c in codes) for p in ['umrah','zamzam']} for d in range(1,30)},'rendered_cells':len(rendered),'rendered_total':sum(r['jumlah'] for r in rendered),'flag_assets_source':'Prior chart assets retained. The LB flag source and hash are recorded in sumber.json. Unknown has no flag.','source_unchanged':source_hash==hashlib.sha256(source.read_bytes()).hexdigest(),'chart':f'{stem}.png','chart_sha256':hashlib.sha256((out/f'{stem}.png').read_bytes()).hexdigest(),'scope':'Baseline audit99 retained; 209 previously appended cards retained. 11 cards for 29 November verified against 569272.jpg.'}
 assert validation['rendered_total']==319 and validation['source_unchanged']
 validation.update(theme='NKL dark navy, teal and lime',palette=palette,zamzam_country_rows=len(zamzam_codes),zamzam_country_codes=zamzam_codes,footer='Sumber: Aplikasi Nusuk',image_dimensions=[W*S,H*S])
 (out/'validasi.json').write_bytes(json.dumps(validation,indent=2).encode('utf-8'))
