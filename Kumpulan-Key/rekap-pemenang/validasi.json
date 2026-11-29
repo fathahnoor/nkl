@@ -1,22 +1,22 @@
 {
-  "source": "kartu-01-28-nov2026.json",
-  "source_sha256": "a957bda6563a5f4a8c42b6b1e022dbbcf985b7a8ef47cb3fadeed5847e574886",
-  "rows": 308,
-  "unique_source_cards": 308,
+  "source": "kartu-01-29-nov2026.json",
+  "source_sha256": "3cf03d7e3c3363c17bfa6ddf5063b84ee4bcbaa3b8a1bd0414198dc2f960f02d",
+  "rows": 319,
+  "unique_source_cards": 319,
   "totals": {
-    "zamzam": 280,
-    "umrah": 28
+    "zamzam": 290,
+    "umrah": 29
   },
   "umrah_country_totals": {
-    "ID": 3,
-    "SN": 1,
-    "SY": 1,
-    "EG": 8,
-    "DZ": 2,
     "NG": 1,
-    "BD": 4,
-    "PK": 5,
     "MA": 1,
+    "ID": 4,
+    "EG": 8,
+    "SY": 1,
+    "PK": 5,
+    "DZ": 2,
+    "BD": 4,
+    "SN": 1,
     "JO": 1,
     "IN": 1
   },
@@ -132,15 +132,19 @@
     "2026-11-28": {
       "umrah": 1,
       "zamzam": 10
+    },
+    "2026-11-29": {
+      "umrah": 1,
+      "zamzam": 10
     }
   },
-  "rendered_cells": 952,
-  "rendered_total": 308,
+  "rendered_cells": 986,
+  "rendered_total": 319,
   "flag_assets_source": "Prior chart assets retained. The LB flag source and hash are recorded in sumber.json. Unknown has no flag.",
   "source_unchanged": true,
-  "chart": "Pemenang-Nusuk-01-28-November-2026-NKL.png",
-  "chart_sha256": "902ba8202a92580b984fbe40e1c831de20465ed1367773a4fcffdca9398c5002",
-  "scope": "Baseline audit99 retained; 198 previously appended cards retained. 11 cards for 28 November verified against 567250.jpg.",
+  "chart": "Pemenang-Nusuk-01-29-November-2026-NKL.png",
+  "chart_sha256": "db881e4255d7297dea9fae433fddfea0a8e05f696fafad2140517db39c0646a8",
+  "scope": "Baseline audit99 retained; 209 previously appended cards retained. 11 cards for 29 November verified against 569272.jpg.",
   "theme": "NKL dark navy, teal and lime",
   "palette": [
     "#172c3c",
@@ -156,8 +160,8 @@
     "IN",
     "SA",
     "BD",
-    "YE",
     "ID",
+    "YE",
     "SD",
     "MA",
     "JO",
@@ -177,7 +181,7 @@
   ],
   "footer": "Sumber: Aplikasi Nusuk",
   "image_dimensions": [
-    3512,
+    3616,
     3868
   ]
 }

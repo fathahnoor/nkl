@@ -27,6 +27,7 @@ umrah,EG,2026-11-25,0
 umrah,EG,2026-11-26,0
 umrah,EG,2026-11-27,1
 umrah,EG,2026-11-28,0
+umrah,EG,2026-11-29,0
 umrah,PK,2026-11-01,0
 umrah,PK,2026-11-02,0
 umrah,PK,2026-11-03,0
@@ -55,6 +56,7 @@ umrah,PK,2026-11-25,0
 umrah,PK,2026-11-26,0
 umrah,PK,2026-11-27,0
 umrah,PK,2026-11-28,1
+umrah,PK,2026-11-29,0
 umrah,BD,2026-11-01,0
 umrah,BD,2026-11-02,0
 umrah,BD,2026-11-03,1
@@ -83,6 +85,7 @@ umrah,BD,2026-11-25,0
 umrah,BD,2026-11-26,0
 umrah,BD,2026-11-27,0
 umrah,BD,2026-11-28,0
+umrah,BD,2026-11-29,0
 umrah,ID,2026-11-01,0
 umrah,ID,2026-11-02,0
 umrah,ID,2026-11-03,0
@@ -111,6 +114,7 @@ umrah,ID,2026-11-25,0
 umrah,ID,2026-11-26,0
 umrah,ID,2026-11-27,0
 umrah,ID,2026-11-28,0
+umrah,ID,2026-11-29,1
 umrah,DZ,2026-11-01,0
 umrah,DZ,2026-11-02,0
 umrah,DZ,2026-11-03,0
@@ -139,6 +143,7 @@ umrah,DZ,2026-11-25,0
 umrah,DZ,2026-11-26,1
 umrah,DZ,2026-11-27,0
 umrah,DZ,2026-11-28,0
+umrah,DZ,2026-11-29,0
 umrah,IN,2026-11-01,0
 umrah,IN,2026-11-02,0
 umrah,IN,2026-11-03,0
@@ -167,6 +172,7 @@ umrah,IN,2026-11-25,0
 umrah,IN,2026-11-26,0
 umrah,IN,2026-11-27,0
 umrah,IN,2026-11-28,0
+umrah,IN,2026-11-29,0
 umrah,JO,2026-11-01,0
 umrah,JO,2026-11-02,0
 umrah,JO,2026-11-03,0
@@ -195,6 +201,7 @@ umrah,JO,2026-11-25,0
 umrah,JO,2026-11-26,0
 umrah,JO,2026-11-27,0
 umrah,JO,2026-11-28,0
+umrah,JO,2026-11-29,0
 umrah,MA,2026-11-01,0
 umrah,MA,2026-11-02,0
 umrah,MA,2026-11-03,0
@@ -223,6 +230,7 @@ umrah,MA,2026-11-25,0
 umrah,MA,2026-11-26,0
 umrah,MA,2026-11-27,0
 umrah,MA,2026-11-28,0
+umrah,MA,2026-11-29,0
 umrah,NG,2026-11-01,0
 umrah,NG,2026-11-02,0
 umrah,NG,2026-11-03,0
@@ -251,6 +259,7 @@ umrah,NG,2026-11-25,1
 umrah,NG,2026-11-26,0
 umrah,NG,2026-11-27,0
 umrah,NG,2026-11-28,0
+umrah,NG,2026-11-29,0
 umrah,SN,2026-11-01,0
 umrah,SN,2026-11-02,0
 umrah,SN,2026-11-03,0
@@ -279,6 +288,7 @@ umrah,SN,2026-11-25,0
 umrah,SN,2026-11-26,0
 umrah,SN,2026-11-27,0
 umrah,SN,2026-11-28,0
+umrah,SN,2026-11-29,0
 umrah,SY,2026-11-01,0
 umrah,SY,2026-11-02,1
 umrah,SY,2026-11-03,0
@@ -307,6 +317,7 @@ umrah,SY,2026-11-25,0
 umrah,SY,2026-11-26,0
 umrah,SY,2026-11-27,0
 umrah,SY,2026-11-28,0
+umrah,SY,2026-11-29,0
 zamzam,EG,2026-11-01,7
 zamzam,EG,2026-11-02,6
 zamzam,EG,2026-11-03,5
@@ -335,6 +346,7 @@ zamzam,EG,2026-11-25,1
 zamzam,EG,2026-11-26,2
 zamzam,EG,2026-11-27,2
 zamzam,EG,2026-11-28,5
+zamzam,EG,2026-11-29,3
 zamzam,PK,2026-11-01,1
 zamzam,PK,2026-11-02,1
 zamzam,PK,2026-11-03,2
@@ -363,6 +375,7 @@ zamzam,PK,2026-11-25,2
 zamzam,PK,2026-11-26,5
 zamzam,PK,2026-11-27,1
 zamzam,PK,2026-11-28,1
+zamzam,PK,2026-11-29,4
 zamzam,IN,2026-11-01,0
 zamzam,IN,2026-11-02,0
 zamzam,IN,2026-11-03,0
@@ -391,6 +404,7 @@ zamzam,IN,2026-11-25,3
 zamzam,IN,2026-11-26,0
 zamzam,IN,2026-11-27,2
 zamzam,IN,2026-11-28,2
+zamzam,IN,2026-11-29,0
 zamzam,SA,2026-11-01,0
 zamzam,SA,2026-11-02,3
 zamzam,SA,2026-11-03,0
@@ -419,6 +433,7 @@ zamzam,SA,2026-11-25,3
 zamzam,SA,2026-11-26,0
 zamzam,SA,2026-11-27,4
 zamzam,SA,2026-11-28,0
+zamzam,SA,2026-11-29,1
 zamzam,BD,2026-11-01,0
 zamzam,BD,2026-11-02,0
 zamzam,BD,2026-11-03,2
@@ -447,34 +462,7 @@ zamzam,BD,2026-11-25,0
 zamzam,BD,2026-11-26,1
 zamzam,BD,2026-11-27,0
 zamzam,BD,2026-11-28,0
-zamzam,YE,2026-11-01,0
-zamzam,YE,2026-11-02,0
-zamzam,YE,2026-11-03,0
-zamzam,YE,2026-11-04,0
-zamzam,YE,2026-11-05,0
-zamzam,YE,2026-11-06,1
-zamzam,YE,2026-11-07,0
-zamzam,YE,2026-11-08,0
-zamzam,YE,2026-11-09,1
-zamzam,YE,2026-11-10,1
-zamzam,YE,2026-11-11,0
-zamzam,YE,2026-11-12,0
-zamzam,YE,2026-11-13,0
-zamzam,YE,2026-11-14,0
-zamzam,YE,2026-11-15,0
-zamzam,YE,2026-11-16,0
-zamzam,YE,2026-11-17,0
-zamzam,YE,2026-11-18,1
-zamzam,YE,2026-11-19,2
-zamzam,YE,2026-11-20,1
-zamzam,YE,2026-11-21,0
-zamzam,YE,2026-11-22,0
-zamzam,YE,2026-11-23,0
-zamzam,YE,2026-11-24,0
-zamzam,YE,2026-11-25,0
-zamzam,YE,2026-11-26,1
-zamzam,YE,2026-11-27,0
-zamzam,YE,2026-11-28,1
+zamzam,BD,2026-11-29,0
 zamzam,ID,2026-11-01,0
 zamzam,ID,2026-11-02,0
 zamzam,ID,2026-11-03,0
@@ -503,6 +491,36 @@ zamzam,ID,2026-11-25,1
 zamzam,ID,2026-11-26,0
 zamzam,ID,2026-11-27,0
 zamzam,ID,2026-11-28,0
+zamzam,ID,2026-11-29,0
+zamzam,YE,2026-11-01,0
+zamzam,YE,2026-11-02,0
+zamzam,YE,2026-11-03,0
+zamzam,YE,2026-11-04,0
+zamzam,YE,2026-11-05,0
+zamzam,YE,2026-11-06,1
+zamzam,YE,2026-11-07,0
+zamzam,YE,2026-11-08,0
+zamzam,YE,2026-11-09,1
+zamzam,YE,2026-11-10,1
+zamzam,YE,2026-11-11,0
+zamzam,YE,2026-11-12,0
+zamzam,YE,2026-11-13,0
+zamzam,YE,2026-11-14,0
+zamzam,YE,2026-11-15,0
+zamzam,YE,2026-11-16,0
+zamzam,YE,2026-11-17,0
+zamzam,YE,2026-11-18,1
+zamzam,YE,2026-11-19,2
+zamzam,YE,2026-11-20,1
+zamzam,YE,2026-11-21,0
+zamzam,YE,2026-11-22,0
+zamzam,YE,2026-11-23,0
+zamzam,YE,2026-11-24,0
+zamzam,YE,2026-11-25,0
+zamzam,YE,2026-11-26,1
+zamzam,YE,2026-11-27,0
+zamzam,YE,2026-11-28,1
+zamzam,YE,2026-11-29,0
 zamzam,SD,2026-11-01,1
 zamzam,SD,2026-11-02,0
 zamzam,SD,2026-11-03,0
@@ -531,6 +549,7 @@ zamzam,SD,2026-11-25,0
 zamzam,SD,2026-11-26,0
 zamzam,SD,2026-11-27,0
 zamzam,SD,2026-11-28,1
+zamzam,SD,2026-11-29,1
 zamzam,MA,2026-11-01,0
 zamzam,MA,2026-11-02,0
 zamzam,MA,2026-11-03,0
@@ -559,6 +578,7 @@ zamzam,MA,2026-11-25,0
 zamzam,MA,2026-11-26,0
 zamzam,MA,2026-11-27,0
 zamzam,MA,2026-11-28,0
+zamzam,MA,2026-11-29,1
 zamzam,JO,2026-11-01,0
 zamzam,JO,2026-11-02,0
 zamzam,JO,2026-11-03,0
@@ -587,6 +607,7 @@ zamzam,JO,2026-11-25,0
 zamzam,JO,2026-11-26,0
 zamzam,JO,2026-11-27,0
 zamzam,JO,2026-11-28,0
+zamzam,JO,2026-11-29,0
 zamzam,AF,2026-11-01,1
 zamzam,AF,2026-11-02,0
 zamzam,AF,2026-11-03,0
@@ -615,6 +636,7 @@ zamzam,AF,2026-11-25,0
 zamzam,AF,2026-11-26,0
 zamzam,AF,2026-11-27,0
 zamzam,AF,2026-11-28,0
+zamzam,AF,2026-11-29,0
 zamzam,LK,2026-11-01,0
 zamzam,LK,2026-11-02,0
 zamzam,LK,2026-11-03,0
@@ -643,6 +665,7 @@ zamzam,LK,2026-11-25,0
 zamzam,LK,2026-11-26,0
 zamzam,LK,2026-11-27,0
 zamzam,LK,2026-11-28,0
+zamzam,LK,2026-11-29,0
 zamzam,SN,2026-11-01,0
 zamzam,SN,2026-11-02,0
 zamzam,SN,2026-11-03,0
@@ -671,6 +694,7 @@ zamzam,SN,2026-11-25,0
 zamzam,SN,2026-11-26,0
 zamzam,SN,2026-11-27,0
 zamzam,SN,2026-11-28,0
+zamzam,SN,2026-11-29,0
 zamzam,SY,2026-11-01,0
 zamzam,SY,2026-11-02,0
 zamzam,SY,2026-11-03,0
@@ -699,6 +723,7 @@ zamzam,SY,2026-11-25,0
 zamzam,SY,2026-11-26,0
 zamzam,SY,2026-11-27,0
 zamzam,SY,2026-11-28,0
+zamzam,SY,2026-11-29,0
 zamzam,BJ,2026-11-01,0
 zamzam,BJ,2026-11-02,0
 zamzam,BJ,2026-11-03,0
@@ -727,6 +752,7 @@ zamzam,BJ,2026-11-25,0
 zamzam,BJ,2026-11-26,1
 zamzam,BJ,2026-11-27,0
 zamzam,BJ,2026-11-28,0
+zamzam,BJ,2026-11-29,0
 zamzam,GB,2026-11-01,0
 zamzam,GB,2026-11-02,0
 zamzam,GB,2026-11-03,1
@@ -755,6 +781,7 @@ zamzam,GB,2026-11-25,0
 zamzam,GB,2026-11-26,0
 zamzam,GB,2026-11-27,0
 zamzam,GB,2026-11-28,0
+zamzam,GB,2026-11-29,0
 zamzam,LB,2026-11-01,0
 zamzam,LB,2026-11-02,0
 zamzam,LB,2026-11-03,0
@@ -783,6 +810,7 @@ zamzam,LB,2026-11-25,0
 zamzam,LB,2026-11-26,0
 zamzam,LB,2026-11-27,0
 zamzam,LB,2026-11-28,0
+zamzam,LB,2026-11-29,0
 zamzam,NE,2026-11-01,0
 zamzam,NE,2026-11-02,0
 zamzam,NE,2026-11-03,0
@@ -811,6 +839,7 @@ zamzam,NE,2026-11-25,0
 zamzam,NE,2026-11-26,0
 zamzam,NE,2026-11-27,0
 zamzam,NE,2026-11-28,0
+zamzam,NE,2026-11-29,0
 zamzam,PH,2026-11-01,0
 zamzam,PH,2026-11-02,0
 zamzam,PH,2026-11-03,0
@@ -839,6 +868,7 @@ zamzam,PH,2026-11-25,0
 zamzam,PH,2026-11-26,0
 zamzam,PH,2026-11-27,0
 zamzam,PH,2026-11-28,0
+zamzam,PH,2026-11-29,0
 zamzam,PS,2026-11-01,0
 zamzam,PS,2026-11-02,0
 zamzam,PS,2026-11-03,0
@@ -867,6 +897,7 @@ zamzam,PS,2026-11-25,0
 zamzam,PS,2026-11-26,0
 zamzam,PS,2026-11-27,0
 zamzam,PS,2026-11-28,0
+zamzam,PS,2026-11-29,0
 zamzam,TD,2026-11-01,0
 zamzam,TD,2026-11-02,0
 zamzam,TD,2026-11-03,0
@@ -895,6 +926,7 @@ zamzam,TD,2026-11-25,0
 zamzam,TD,2026-11-26,0
 zamzam,TD,2026-11-27,0
 zamzam,TD,2026-11-28,0
+zamzam,TD,2026-11-29,0
 zamzam,US,2026-11-01,0
 zamzam,US,2026-11-02,0
 zamzam,US,2026-11-03,0
@@ -923,6 +955,7 @@ zamzam,US,2026-11-25,0
 zamzam,US,2026-11-26,0
 zamzam,US,2026-11-27,1
 zamzam,US,2026-11-28,0
+zamzam,US,2026-11-29,0
 zamzam,XX,2026-11-01,0
 zamzam,XX,2026-11-02,0
 zamzam,XX,2026-11-03,0
@@ -951,3 +984,4 @@ zamzam,XX,2026-11-25,0
 zamzam,XX,2026-11-26,0
 zamzam,XX,2026-11-27,0
 zamzam,XX,2026-11-28,0
+zamzam,XX,2026-11-29,0

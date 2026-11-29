@@ -16,6 +16,18 @@ highlights for Indonesia. Entries below record the status at the time of each
 local update.
 
 
+## Winner recap through 29 November 2026
+
+Takumi checked 11 list cards in screenshot 569272.jpg. The ten Zamzam
+cards show Pakistan (4), Egypt (3), Morocco (1), Saudi Arabia (1), and
+Sudan (1). The Indonesia Umrah card appears both at the top and in the
+list and is counted once. The dataset retains the 308 prior records.
+
+The recap totals 319 cards (290 Zamzam and 29 Umrah). Both charts retain
+the teal outline for Indonesia. The HTML chart source embeds the SVG used
+to render the PDF and PNG. The local renderer uses Pillow, svglib,
+ReportLab, and PyMuPDF.
+
 ## Winner recap through 28 November 2026
 
 Source: screenshot 567250.jpg supplied for 28 November. The 11 additions
