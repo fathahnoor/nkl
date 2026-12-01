@@ -22,6 +22,19 @@ highlights for Indonesia. Entries below record the status at the time of each
 local update.
 
 
+## Winner recap through 1 December 2026
+
+Akira checked 11 list cards in screenshot 574044.jpg. Mauritius has one
+Umrah card. The ten Zamzam cards show Egypt (3), Pakistan (2), Bangladesh
+(2), India (1), Saudi Arabia (1), and Yemen (1). The featured Umrah card
+repeats the last list card and is counted once. The 330 earlier records
+are preserved. The screenshot and Mauritius flag hashes are in sumber.json.
+
+The recap covers 341 cards (31 Umrah and 310 Zamzam) from 1 November to
+1 December. Both charts highlight Indonesia. The chart and publication
+check use full dates so a 1 December win ranks above an equally numerous
+November result. No winner names are added to the dataset.
+
 ## Winner recap through 30 November 2026
 
 Akira checked screenshot 571976.jpg on 1 December 2026 WIB. The ten

@@ -3,6 +3,7 @@
 import argparse
 from collections import Counter
 import csv
+from datetime import date
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -19,6 +20,20 @@ ROOT = RECAP.parents[1]
 WEB = ROOT / "Salin-Kode-Nusuk"
 
 
+MONTHS = (
+    "Januari", "Februari", "Maret", "April", "Mei", "Juni",
+    "Juli", "Agustus", "September", "Oktober", "November", "Desember",
+)
+
+
+def format_period(start, end):
+    if (start.year, start.month) == (end.year, end.month):
+        return f"{start.day}-{end.day} {MONTHS[end.month - 1]} {end.year}"
+    start_year = f" {start.year}" if start.year != end.year else ""
+    return (f"{start.day} {MONTHS[start.month - 1]}{start_year}-"
+            f"{end.day} {MONTHS[end.month - 1]} {end.year}")
+
+
 def check_country_order(rows):
     with (RECAP / "agregat-grafik.csv").open(encoding="utf-8-sig", newline="") as file:
         chart_rows = list(csv.DictReader(file))
@@ -30,7 +45,8 @@ def check_country_order(rows):
             if category == prize:
                 dates_by_country.setdefault(row["code"], []).append(row["date"])
         expected = sorted(dates_by_country, key=lambda code: (
-            -len(dates_by_country[code]), -int(max(dates_by_country[code])[-2:]), code
+            -len(dates_by_country[code]),
+            -date.fromisoformat(max(dates_by_country[code])).toordinal(), code
         ))
         actual = list(dict.fromkeys(
             row["kode_negara"] for row in chart_rows if row["hadiah"] == prize
@@ -43,9 +59,13 @@ def check_country_order(rows):
 
 
 def check_local():
-    dataset = max(RECAP.glob("kartu-01-??-nov2026.json"))
-    day = int(dataset.name.split("-")[2])
-    rows = json.loads(dataset.read_text(encoding="utf-8-sig"))
+    datasets = (
+        (path, json.loads(path.read_text(encoding="utf-8-sig")))
+        for path in sorted(RECAP.glob("kartu-*.json"))
+    )
+    dataset, rows = max(datasets, key=lambda item: max(row["date"] for row in item[1]))
+    dates = [date.fromisoformat(row["date"]) for row in rows]
+    period = format_period(min(dates), max(dates))
     counts = Counter(
         "umrah" if "umrah" in row["prize"].lower() else "zamzam" for row in rows
     )
@@ -66,7 +86,7 @@ def check_local():
     section = re.search(r'<section id="rekap-pemenang"[^>]*>(.*?)</section>',
                         index.decode("utf-8"), re.DOTALL)
     summary = (
-        f"Rekap 1-{day} November 2026: {counts['umrah']} pemenang Umrah dan "
+        f"Rekap {period}: {counts['umrah']} pemenang Umrah dan "
         f"{counts['zamzam']} pemenang Zamzam ({len(rows)} kartu)."
     )
     versioned_chart = f"{chart}?v={metadata['chart_sha256'][:12]}"
