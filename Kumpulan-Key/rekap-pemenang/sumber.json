@@ -21,9 +21,10 @@
     "562878.jpg": "eeafe4523e8af5c2db818b6b274fce90df29971f5c3f14020f63114681cd94da",
     "564641.jpg": "e4f82e689af688ec24f58bc7db6b93bdff40cda79cc1a8bf460c3f95c30c81ed",
     "567250.jpg": "61cc0692f8ad44c79e40fe425b6b6f9cb41ea9fd47778910932c9468c0c1a43e",
-    "569272.jpg": "e3b210b73f8e673695ecf7126596a895c515b5813bc4628236de9f8728c68248"
+    "569272.jpg": "e3b210b73f8e673695ecf7126596a895c515b5813bc4628236de9f8728c68248",
+    "571976.jpg": "942d7a7b137524d9569b789b8fb7095647b3cb218cec207d1a3e924b135db46f"
   },
-  "new_source_cards": 220,
+  "new_source_cards": 231,
   "excluded": "Featured winner at the top duplicates list card 11, so it is not counted again. Names are omitted. Country values are app labels, not independently verified nationality.",
   "date_11_basis": "Yesterday on screenshot captured 12 November 2026, consistent with the user request.",
   "date_12_basis": "Yesterday on screenshot captured 13 November 2026 at 01:23 WIB, consistent with the user request for 12 November.",
@@ -87,5 +88,7 @@
   "date_28_basis": "Yesterday label on Today tab, assigned to 28 November by user request",
   "audit_28": "OpenBot channel attachment d1b48757-3a2b-4af9-a233-e7a7c0f6d681 (567250.jpg). 11 list cards verified visually; the featured Umrah and partially repeated card at the screenshot seam both duplicate list card 11.",
   "date_29_basis": "Yesterday label on Today tab, assigned to 29 November by user request",
-  "audit_29": "OpenBot channel attachment 7860b5cf-1bce-448c-a26b-2d37b6ab6004 (569272.jpg). 11 list cards verified visually. The featured Umrah duplicates list card 11."
+  "audit_29": "OpenBot channel attachment 7860b5cf-1bce-448c-a26b-2d37b6ab6004 (569272.jpg). 11 list cards verified visually. The featured Umrah duplicates list card 11.",
+  "date_30_basis": "Yesterday label on Today tab, assigned to 30 November by user request",
+  "audit_30": "OpenBot channel attachment 82fb1ea6-d765-4d1b-9f86-64c387f1c93e (571976.jpg). 11 list cards verified visually. The featured Umrah duplicates list card 11."
 }
