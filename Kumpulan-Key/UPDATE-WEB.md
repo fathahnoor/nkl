@@ -22,6 +22,18 @@ highlights for Indonesia. Entries below record the status at the time of each
 local update.
 
 
+## Winner recap through 3 December 2026
+
+Akira checked 11 list cards in screenshot 578210.jpg. Tunisia has one
+Umrah card. The ten Zamzam cards show Pakistan (3), Egypt (2), India (1),
+Afghanistan (1), Sudan (1), Jordan (1), and Saudi Arabia (1). The featured
+Umrah and the partial card at the screenshot seam repeat card 11. The
+dataset preserves all 352 earlier cards and omits winner names.
+
+The recap covers 363 cards (33 Umrah and 330 Zamzam). Both charts highlight
+Indonesia and rank ties by the latest win date. The source and Tunisia flag
+hashes are recorded in sumber.json.
+
 ## Winner recap through 2 December 2026
 
 Screenshot 576738.jpg shows eleven list cards. Egypt has one Umrah card.
