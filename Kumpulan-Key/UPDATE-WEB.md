@@ -22,6 +22,17 @@ highlights for Indonesia. Entries below record the status at the time of each
 local update.
 
 
+## Winner recap through 2 December 2026
+
+Screenshot 576738.jpg shows eleven list cards. Egypt has one Umrah card.
+The ten Zamzam cards show Saudi Arabia (3), Pakistan (2), India (2),
+Egypt (1), Kuwait (1), and Bangladesh (1). The featured Umrah repeats
+list card 11 and counts once. Two Zamzam cards have no visible name,
+and both show their prize and country. All 341 earlier rows are preserved.
+
+The recap now covers 352 cards (32 Umrah and 320 Zamzam). Both charts
+highlight Indonesia and rank ties by the most recent win date.
+
 ## Winner recap through 1 December 2026
 
 Akira checked 11 list cards in screenshot 574044.jpg. Mauritius has one

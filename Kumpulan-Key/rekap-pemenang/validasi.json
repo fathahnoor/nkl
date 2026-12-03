@@ -1,14 +1,14 @@
 {
-  "source": "kartu-2026-11-01--2026-12-01.json",
-  "source_sha256": "499dfdf50e4a9e16a5a8461d2afd5be811c13a69bdf0742217a6cb2b780cd501",
-  "rows": 341,
-  "unique_source_cards": 341,
+  "source": "kartu-2026-11-01--2026-12-02.json",
+  "source_sha256": "6681d800423f8d7dec4104fdfa91abe8c143c0f9674934c50bf6b478ce08513f",
+  "rows": 352,
+  "unique_source_cards": 352,
   "totals": {
-    "zamzam": 310,
-    "umrah": 31
+    "zamzam": 320,
+    "umrah": 32
   },
   "umrah_country_totals": {
-    "EG": 8,
+    "EG": 9,
     "PK": 6,
     "ID": 4,
     "BD": 4,
@@ -145,15 +145,19 @@
     "2026-12-01": {
       "umrah": 1,
       "zamzam": 10
+    },
+    "2026-12-02": {
+      "umrah": 1,
+      "zamzam": 10
     }
   },
-  "rendered_cells": 1085,
-  "rendered_total": 341,
-  "flag_assets_source": "Prior chart assets retained. The MU and LB flag sources and hashes are recorded in sumber.json. Unknown has no flag.",
+  "rendered_cells": 1152,
+  "rendered_total": 352,
+  "flag_assets_source": "Prior chart assets retained. The KW, MU and LB flag sources and hashes are recorded in sumber.json. Unknown has no flag.",
   "source_unchanged": true,
-  "chart": "Pemenang-Nusuk-01-November-01-Desember-2026-NKL.png",
-  "chart_sha256": "58527420722f0d8ba14e44546b036af4e4ea71d52a7bc87205cf84592ac107f3",
-  "scope": "Baseline audit99 retained; 231 previously appended cards retained. 11 cards for 1 December verified against 574044.jpg.",
+  "chart": "Pemenang-Nusuk-01-November-02-Desember-2026-NKL.png",
+  "chart_sha256": "25545aa75b0fd25bf921bf5ce6893c34dba2b47276b4700553e3a15b2a42d768",
+  "scope": "Baseline audit99 retained; 242 previously appended cards retained. 11 cards for 2 December verified against 576738.jpg.",
   "theme": "NKL dark navy, teal and lime",
   "palette": [
     "#172c3c",
@@ -162,7 +166,7 @@
     "#45f4e5",
     "#d6ff58"
   ],
-  "zamzam_country_rows": 23,
+  "zamzam_country_rows": 24,
   "zamzam_country_codes": [
     "EG",
     "PK",
@@ -176,6 +180,7 @@
     "JO",
     "LK",
     "AF",
+    "KW",
     "US",
     "BJ",
     "LB",
@@ -190,7 +195,7 @@
   ],
   "footer": "Sumber: Aplikasi Nusuk",
   "image_dimensions": [
-    3824,
-    3952
+    3928,
+    4036
   ]
 }

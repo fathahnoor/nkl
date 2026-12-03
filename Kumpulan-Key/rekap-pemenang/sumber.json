@@ -23,7 +23,8 @@
     "567250.jpg": "61cc0692f8ad44c79e40fe425b6b6f9cb41ea9fd47778910932c9468c0c1a43e",
     "569272.jpg": "e3b210b73f8e673695ecf7126596a895c515b5813bc4628236de9f8728c68248",
     "571976.jpg": "942d7a7b137524d9569b789b8fb7095647b3cb218cec207d1a3e924b135db46f",
-    "574044.jpg": "9264de454f38e90d6280d104fa1fc6682a91847c1f0e5090946c351be28b1065"
+    "574044.jpg": "9264de454f38e90d6280d104fa1fc6682a91847c1f0e5090946c351be28b1065",
+    "576738.jpg": "37e3dd31b1ae0bf37963278644a630e8495781786146ed579e4c59705e1a435b"
   },
   "new_source_cards": 242,
   "excluded": "Featured winner at the top duplicates list card 11, so it is not counted again. Names are omitted. Country values are app labels, not independently verified nationality.",
@@ -97,5 +98,11 @@
   "flag_MU": {
     "url": "https://flagcdn.com/w160/mu.png",
     "sha256": "7ab38707bf6f4c5d0371287d641cfa36f4516f4f7b70ae2b2738c579282ef7c2"
+  },
+  "date_2026_12_02_basis": "Yesterday label on Today tab, assigned to 2 December by user request",
+  "audit_2026_12_02": "OpenBot channel attachment 8aeced6d-f163-44cf-a939-9464c733f06e (576738.jpg). 11 list cards checked visually. The featured Umrah duplicates list card 11. Cards 2 and 3 show country and prize with no visible winner name.",
+  "flag_KW": {
+    "url": "https://flagcdn.com/w160/kw.png",
+    "sha256": "2805d559580a539ccb6a45c90a04440e97d4a7e162f4e503c18696c966f63d90"
   }
 }
