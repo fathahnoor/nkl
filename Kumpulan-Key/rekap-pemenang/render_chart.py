@@ -13,31 +13,31 @@ import json, csv, hashlib, base64
 from check_publication import MONTHS, format_period
 
 root=Path(__file__).resolve().parent
-source=root/'kartu-2026-11-01--2026-12-04.json'
+source=root/'kartu-2026-11-01--2026-12-05.json'
 out=root
 rows=json.loads(source.read_text(encoding='utf-8-sig'))
 source_hash=hashlib.sha256(source.read_bytes()).hexdigest()
-assert len(rows)==374
-assert len({(r['source'],r['source_card']) for r in rows})==374
+assert len(rows)==385
+assert len({(r['source'],r['source_card']) for r in rows})==385
 assert all(r['source'] and r['source_card'] and r['verification'] for r in rows)
 def prize(r): return 'umrah' if 'umrah' in r['prize'].lower() else 'zamzam'
 dates = sorted({date.fromisoformat(row['date']) for row in rows})
-assert len(dates) == (dates[-1] - dates[0]).days + 1 == 34
+assert len(dates) == (dates[-1] - dates[0]).days + 1 == 35
 date_index = {day.isoformat(): index for index, day in enumerate(dates, 1)}
 period = format_period(dates[0], dates[-1])
 day_numbers = range(1, len(dates) + 1)
 counts=Counter((prize(r),r['code'],date_index[r['date']]) for r in rows)
 totals=Counter(prize(r) for r in rows)
-assert totals=={'umrah':34,'zamzam':340}
+assert totals=={'umrah':35,'zamzam':350}
 for d in day_numbers:
     assert sum(v for (p,c,day),v in counts.items() if p=='umrah' and day==d)==1
     assert sum(v for (p,c,day),v in counts.items() if p=='zamzam' and day==d)==10
 umrah=Counter({c:sum(counts['umrah',c,d] for d in day_numbers) for c in {r['code'] for r in rows}})
-assert +umrah=={'EG':9,'PK':6,'BD':4,'MA':1,'SY':1,'IN':1,'ID':4,'SN':1,'DZ':2,'JO':2,'NG':1,'MU':1,'TN':1}
+assert +umrah=={'EG':10,'PK':6,'BD':4,'MA':1,'SY':1,'IN':1,'ID':4,'SN':1,'DZ':2,'JO':2,'NG':1,'MU':1,'TN':1}
 assert {c:counts['zamzam',c,8] for c in ['IN','EG','SA','PK','BD']}=={'IN':2,'EG':3,'SA':3,'PK':1,'BD':1}
-for day,expected in [(34,{'EG':3,'SA':2,'JO':1,'CN':1,'IN':1,'SD':1,'PK':1}),(33,{'IN':1,'EG':2,'AF':1,'SD':1,'PK':3,'JO':1,'SA':1}),(32,{'EG':1,'KW':1,'SA':3,'PK':2,'BD':1,'IN':2}),(10,{'PK':3,'EG':2,'BD':1,'YE':1,'PH':1,'IN':1,'AF':1}),(11,{'EG':4,'PK':3,'BD':2,'TD':1}),(12,{'PK':5,'EG':3,'BD':1,'SD':1}),(13,{'EG':4,'ID':1,'LK':1,'MA':1,'BD':1,'SA':1,'PK':1}),(14,{'EG':3,'PK':3,'IN':2,'SN':1,'SA':1}),(15,{'IN':1,'SA':2,'EG':3,'SY':1,'BD':2,'PK':1}),(16,{'PK':3,'SD':1,'EG':2,'IN':1,'SA':1,'BD':2}),(17,{'PK':4,'SD':1,'ID':1,'IN':1,'MA':1,'BD':1,'EG':1}),(18,{'EG':6,'PK':1,'MA':1,'YE':1,'IN':1}),(19,{'EG':3,'YE':2,'PK':2,'JO':1,'PS':1,'IN':1}),(20,{'PK':1,'EG':4,'IN':2,'XX':1,'YE':1,'SD':1}),(21,{'EG':2,'PK':2,'JO':1,'NE':1,'ID':1,'BD':1,'IN':2}),(22,{'BD':1,'SA':2,'PK':4,'IN':1,'MA':1,'LB':1}),(23,{'IN':3,'EG':4,'PK':3}),(24,{'SA':2,'EG':6,'PK':1,'BD':1}),(25,{'SA':3,'IN':3,'ID':1,'PK':2,'EG':1}),(26,{'PK':5,'BD':1,'BJ':1,'EG':2,'YE':1}),(27,{'US':1,'EG':2,'SA':4,'IN':2,'PK':1}),(28,{'EG':5,'IN':2,'PK':1,'YE':1,'SD':1}),(29,{'PK':4,'EG':3,'MA':1,'SA':1,'SD':1}),(30,{'PK':5,'IN':3,'SA':1,'EG':1}),(31,{'EG':3,'PK':2,'BD':2,'IN':1,'SA':1,'YE':1})]:
+for day,expected in [(35,{'PK':2,'EG':2,'IN':2,'CM':1,'TR':1,'YE':2}),(34,{'EG':3,'SA':2,'JO':1,'CN':1,'IN':1,'SD':1,'PK':1}),(33,{'IN':1,'EG':2,'AF':1,'SD':1,'PK':3,'JO':1,'SA':1}),(32,{'EG':1,'KW':1,'SA':3,'PK':2,'BD':1,'IN':2}),(10,{'PK':3,'EG':2,'BD':1,'YE':1,'PH':1,'IN':1,'AF':1}),(11,{'EG':4,'PK':3,'BD':2,'TD':1}),(12,{'PK':5,'EG':3,'BD':1,'SD':1}),(13,{'EG':4,'ID':1,'LK':1,'MA':1,'BD':1,'SA':1,'PK':1}),(14,{'EG':3,'PK':3,'IN':2,'SN':1,'SA':1}),(15,{'IN':1,'SA':2,'EG':3,'SY':1,'BD':2,'PK':1}),(16,{'PK':3,'SD':1,'EG':2,'IN':1,'SA':1,'BD':2}),(17,{'PK':4,'SD':1,'ID':1,'IN':1,'MA':1,'BD':1,'EG':1}),(18,{'EG':6,'PK':1,'MA':1,'YE':1,'IN':1}),(19,{'EG':3,'YE':2,'PK':2,'JO':1,'PS':1,'IN':1}),(20,{'PK':1,'EG':4,'IN':2,'XX':1,'YE':1,'SD':1}),(21,{'EG':2,'PK':2,'JO':1,'NE':1,'ID':1,'BD':1,'IN':2}),(22,{'BD':1,'SA':2,'PK':4,'IN':1,'MA':1,'LB':1}),(23,{'IN':3,'EG':4,'PK':3}),(24,{'SA':2,'EG':6,'PK':1,'BD':1}),(25,{'SA':3,'IN':3,'ID':1,'PK':2,'EG':1}),(26,{'PK':5,'BD':1,'BJ':1,'EG':2,'YE':1}),(27,{'US':1,'EG':2,'SA':4,'IN':2,'PK':1}),(28,{'EG':5,'IN':2,'PK':1,'YE':1,'SD':1}),(29,{'PK':4,'EG':3,'MA':1,'SA':1,'SD':1}),(30,{'PK':5,'IN':3,'SA':1,'EG':1}),(31,{'EG':3,'PK':2,'BD':2,'IN':1,'SA':1,'YE':1})]:
     assert {c:n for (p,c,d),n in counts.items() if p=='zamzam' and d==day}==expected
-assert counts['umrah','BD',10]==1 and counts['umrah','PK',11]==1 and counts['umrah','IN',12]==1 and counts['umrah','BD',13]==1 and counts['umrah','PK',14]==1 and counts['umrah','ID',15]==1 and counts['umrah','SN',16]==1 and counts['umrah','EG',17]==1 and counts['umrah','EG',18]==1 and counts['umrah','ID',19]==1 and counts['umrah','DZ',20]==1 and counts['umrah','JO',21]==1 and counts['umrah','EG',22]==1 and counts['umrah','EG',23]==1 and counts['umrah','ID',24]==1 and counts['umrah','NG',25]==1 and counts['umrah','DZ',26]==1 and counts['umrah','EG',27]==1 and counts['umrah','PK',28]==1 and counts['umrah','ID',29]==1 and counts['umrah','PK',30]==1 and counts['umrah','MU',31]==1 and counts['umrah','EG',32]==1 and counts['umrah','TN',33]==1 and counts['umrah','JO',34]==1
+assert counts['umrah','BD',10]==1 and counts['umrah','PK',11]==1 and counts['umrah','IN',12]==1 and counts['umrah','BD',13]==1 and counts['umrah','PK',14]==1 and counts['umrah','ID',15]==1 and counts['umrah','SN',16]==1 and counts['umrah','EG',17]==1 and counts['umrah','EG',18]==1 and counts['umrah','ID',19]==1 and counts['umrah','DZ',20]==1 and counts['umrah','JO',21]==1 and counts['umrah','EG',22]==1 and counts['umrah','EG',23]==1 and counts['umrah','ID',24]==1 and counts['umrah','NG',25]==1 and counts['umrah','DZ',26]==1 and counts['umrah','EG',27]==1 and counts['umrah','PK',28]==1 and counts['umrah','ID',29]==1 and counts['umrah','PK',30]==1 and counts['umrah','MU',31]==1 and counts['umrah','EG',32]==1 and counts['umrah','TN',33]==1 and counts['umrah','JO',34]==1 and counts['umrah','EG',35]==1
 codes = sorted({r['code'] for r in rows})
 country_totals = Counter()
 last_win = {}
@@ -56,8 +56,8 @@ flags_path=root/'flag-assets.json'
 flags={r['code'].upper():Image.open(BytesIO(base64.b64decode(r['data']))).convert('RGBA') for r in json.loads(flags_path.read_text())}
 assert set(codes)-{'XX'}<=set(flags)
 zamzam_codes = ranked_countries['zamzam']
-assert len(zamzam_codes)==25 and {'CN','JO','PS','MA','SY','XX','NE','LB','KW'} <= set(zamzam_codes)
-S=2; W,H=2068,2102
+assert len(zamzam_codes)==27 and {'CM','TR','CN','JO','PS','MA','SY','XX','NE','LB','KW'} <= set(zamzam_codes)
+S=2; W,H=2120,2186
 elements = []
 
 def rect(x, y, width, height, fill, radius=0, extra=''):
@@ -120,11 +120,11 @@ for p,title,top in [('umrah','Umrah',132),('zamzam','Zamzam',852)]:
     for d in day_numbers:text(X+(d-1)*STEP+SIZE/2,y,str(sum(counts[p,c,d] for c in countries)),17,True,anchor='ma')
     text(W-48,y,str(totals[p]),17,True,anchor='ra')
 elements.append(f'<line x1="48" y1="818" x2="{W-48}" y2="818" stroke="#23485e" />')
-text(48,2042,'374 kartu terverifikasi | 1 kartu = 1 pemenang',16,fill='#a8bdd2')
+text(48,2126,'385 kartu terverifikasi | 1 kartu = 1 pemenang',16,fill='#a8bdd2')
 for k,(n,label) in enumerate([(0,'0'),(1,'1'),(2,'2-3'),(4,'4-5'),(6,'6+')]):
-    x=510+k*74;box(x,2038,21,n);text(x+27,2040,label,15,fill='#a8bdd2')
-text(48,2072,'Sumber: Aplikasi Nusuk',14,fill='#a8bdd2')
-stem='Pemenang-Nusuk-01-November-04-Desember-2026-NKL'
+    x=510+k*74;box(x,2122,21,n);text(x+27,2124,label,15,fill='#a8bdd2')
+text(48,2156,'Sumber: Aplikasi Nusuk',14,fill='#a8bdd2')
+stem='Pemenang-Nusuk-01-November-05-Desember-2026-NKL'
 slug = stem.lower()
 svg = (
     f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
@@ -158,8 +158,8 @@ with fitz.open(pdf_path) as pdf:
 
 with (out/'agregat-grafik.csv').open('w',encoding='utf-8-sig',newline='') as f:
     writer=csv.DictWriter(f,fieldnames=['hadiah','kode_negara','tanggal','jumlah'],lineterminator='\n');writer.writeheader();writer.writerows(rendered)
-validation={'source':source.name,'source_sha256':source_hash,'rows':len(rows),'unique_source_cards':374,'totals':dict(totals),'umrah_country_totals':{code: umrah[code] for code in ranked_countries['umrah']},'daily':{dates[d-1].isoformat():{p:sum(counts[p,c,d] for c in codes) for p in ['umrah','zamzam']} for d in day_numbers},'rendered_cells':len(rendered),'rendered_total':sum(r['jumlah'] for r in rendered),'flag_assets_source':'Prior chart assets retained. The CN, TN, KW, MU and LB flag sources and hashes are recorded in sumber.json. Unknown has no flag.','source_unchanged':source_hash==hashlib.sha256(source.read_bytes()).hexdigest(),'chart':f'{stem}.png','chart_sha256':hashlib.sha256((out/f'{stem}.png').read_bytes()).hexdigest(),'scope':'Baseline audit99 retained; 264 previously appended cards retained. 11 cards for 4 December verified against 580255.jpg.'}
-assert validation['rendered_total']==374 and validation['source_unchanged']
+validation={'source':source.name,'source_sha256':source_hash,'rows':len(rows),'unique_source_cards':385,'totals':dict(totals),'umrah_country_totals':{code: umrah[code] for code in ranked_countries['umrah']},'daily':{dates[d-1].isoformat():{p:sum(counts[p,c,d] for c in codes) for p in ['umrah','zamzam']} for d in day_numbers},'rendered_cells':len(rendered),'rendered_total':sum(r['jumlah'] for r in rendered),'flag_assets_source':'Prior chart assets retained. The CM, TR, CN, TN, KW, MU and LB flag sources and hashes are recorded in sumber.json. Unknown has no flag.','source_unchanged':source_hash==hashlib.sha256(source.read_bytes()).hexdigest(),'chart':f'{stem}.png','chart_sha256':hashlib.sha256((out/f'{stem}.png').read_bytes()).hexdigest(),'scope':'Baseline audit99 retained; 275 previously appended cards retained. 11 cards for 5 December verified against 582493.jpg.'}
+assert validation['rendered_total']==385 and validation['source_unchanged']
 validation.update(theme='NKL dark navy, teal and lime',palette=palette,zamzam_country_rows=len(zamzam_codes),zamzam_country_codes=zamzam_codes,footer='Sumber: Aplikasi Nusuk',image_dimensions=[W*S,H*S])
 (out/'validasi.json').write_bytes(json.dumps(validation,indent=2).encode('utf-8'))
 print(json.dumps(validation,indent=2))

@@ -26,7 +26,8 @@
     "574044.jpg": "9264de454f38e90d6280d104fa1fc6682a91847c1f0e5090946c351be28b1065",
     "576738.jpg": "37e3dd31b1ae0bf37963278644a630e8495781786146ed579e4c59705e1a435b",
     "578210.jpg": "7edc4b8e51bbecd858f8c9f3fe0f2f5e466e46397b3478cc151999f76fd9acdf",
-    "580255.jpg": "41c12931008df18d0a2e50b22513103eb78d8b59231ea7d1a1ed057eeeedd606"
+    "580255.jpg": "41c12931008df18d0a2e50b22513103eb78d8b59231ea7d1a1ed057eeeedd606",
+    "582493.jpg": "656666d5fcb0b338d73514250e89e04bf8aec5392fb9cf6bd2d66511b4c1c8eb"
   },
   "new_source_cards": 275,
   "excluded": "Featured winner at the top duplicates list card 11, so it is not counted again. Names are omitted. Country values are app labels, not independently verified nationality.",
@@ -118,5 +119,15 @@
   "flag_CN": {
     "url": "https://flagcdn.com/w160/cn.png",
     "sha256": "778ca166d19bee6fb75cb4995d90acaec2589ce6e9db8720b1df79eecaf523a4"
-  }
+  },
+  "flag_CM": {
+    "url": "https://flagcdn.com/w160/cm.png",
+    "sha256": "91d2f0756a337d1c7a380b47f9988d46f8dbc7299be8968c34925359faff584e"
+  },
+  "flag_TR": {
+    "url": "https://flagcdn.com/w160/tr.png",
+    "sha256": "b6e2a52640a4660e853995e2900d6349679aace2add82ce389b54aecab141b4c"
+  },
+  "date_2026_12_05_basis": "Yesterday label on Today tab, assigned to 5 December by user request",
+  "audit_2026_12_05": "OpenBot channel attachment 997f2c46-0f99-42b8-a6d6-8cc598be6410 (582493.jpg). 11 list cards checked visually. The featured Umrah and partial card at the screenshot seam duplicate list card 11."
 }
