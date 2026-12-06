@@ -1,19 +1,19 @@
 {
-  "source": "kartu-2026-11-01--2026-12-05.json",
-  "source_sha256": "7e1c31d5b330a74d791e09b1388e29992513df8fb5cf2064bf0c00a059a3833c",
-  "rows": 385,
-  "unique_source_cards": 385,
+  "source": "kartu-2026-11-01--2026-12-06.json",
+  "source_sha256": "ed1b3054e014a4f6d4df0f5d764500731803810fb41503e7d6df166053ad4fff",
+  "rows": 396,
+  "unique_source_cards": 396,
   "totals": {
-    "zamzam": 350,
-    "umrah": 35
+    "zamzam": 360,
+    "umrah": 36
   },
   "umrah_country_totals": {
     "EG": 10,
     "PK": 6,
     "ID": 4,
     "BD": 4,
+    "DZ": 3,
     "JO": 2,
-    "DZ": 2,
     "TN": 1,
     "MU": 1,
     "NG": 1,
@@ -162,15 +162,19 @@
     "2026-12-05": {
       "umrah": 1,
       "zamzam": 10
+    },
+    "2026-12-06": {
+      "umrah": 1,
+      "zamzam": 10
     }
   },
-  "rendered_cells": 1400,
-  "rendered_total": 385,
-  "flag_assets_source": "Prior chart assets retained. The CM, TR, CN, TN, KW, MU and LB flag sources and hashes are recorded in sumber.json. Unknown has no flag.",
+  "rendered_cells": 1476,
+  "rendered_total": 396,
+  "flag_assets_source": "Prior chart assets retained. The SO, CM, TR, CN, TN, KW, MU and LB flag sources and hashes are recorded in sumber.json. Unknown has no flag.",
   "source_unchanged": true,
-  "chart": "Pemenang-Nusuk-01-November-05-Desember-2026-NKL.png",
-  "chart_sha256": "dab622b2c61e853a60f62ff660344a8ccd8cd8b0f0438a98869c645034475536",
-  "scope": "Baseline audit99 retained; 275 previously appended cards retained. 11 cards for 5 December verified against 582493.jpg.",
+  "chart": "Pemenang-Nusuk-01-November-06-Desember-2026-NKL.png",
+  "chart_sha256": "2b3d47bbd1dcd5c7e70f90e92fc4745b94d97bfb6a42df7f540c13f48a35c400",
+  "scope": "Baseline audit99 retained; 286 previously appended cards retained. 11 cards for 6 December verified against 584256.jpg.",
   "theme": "NKL dark navy, teal and lime",
   "palette": [
     "#172c3c",
@@ -179,7 +183,7 @@
     "#45f4e5",
     "#d6ff58"
   ],
-  "zamzam_country_rows": 27,
+  "zamzam_country_rows": 28,
   "zamzam_country_codes": [
     "EG",
     "PK",
@@ -188,11 +192,12 @@
     "BD",
     "YE",
     "SD",
-    "MA",
     "ID",
+    "MA",
     "JO",
     "AF",
     "LK",
+    "SO",
     "CM",
     "TR",
     "CN",
@@ -211,7 +216,7 @@
   ],
   "footer": "Sumber: Aplikasi Nusuk",
   "image_dimensions": [
-    4240,
-    4372
+    4344,
+    4456
   ]
 }

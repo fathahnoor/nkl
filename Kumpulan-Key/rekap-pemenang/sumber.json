@@ -27,9 +27,10 @@
     "576738.jpg": "37e3dd31b1ae0bf37963278644a630e8495781786146ed579e4c59705e1a435b",
     "578210.jpg": "7edc4b8e51bbecd858f8c9f3fe0f2f5e466e46397b3478cc151999f76fd9acdf",
     "580255.jpg": "41c12931008df18d0a2e50b22513103eb78d8b59231ea7d1a1ed057eeeedd606",
-    "582493.jpg": "656666d5fcb0b338d73514250e89e04bf8aec5392fb9cf6bd2d66511b4c1c8eb"
+    "582493.jpg": "656666d5fcb0b338d73514250e89e04bf8aec5392fb9cf6bd2d66511b4c1c8eb",
+    "584256.jpg": "b2b866e997f60009b36f68b0cc86ec56d1f2ec78e3e4b2d68f6b4de10cadc37d"
   },
-  "new_source_cards": 275,
+  "new_source_cards": 297,
   "excluded": "Featured winner at the top duplicates list card 11, so it is not counted again. Names are omitted. Country values are app labels, not independently verified nationality.",
   "date_11_basis": "Yesterday on screenshot captured 12 November 2026, consistent with the user request.",
   "date_12_basis": "Yesterday on screenshot captured 13 November 2026 at 01:23 WIB, consistent with the user request for 12 November.",
@@ -129,5 +130,11 @@
     "sha256": "b6e2a52640a4660e853995e2900d6349679aace2add82ce389b54aecab141b4c"
   },
   "date_2026_12_05_basis": "Yesterday label on Today tab, assigned to 5 December by user request",
-  "audit_2026_12_05": "OpenBot channel attachment 997f2c46-0f99-42b8-a6d6-8cc598be6410 (582493.jpg). 11 list cards checked visually. The featured Umrah and partial card at the screenshot seam duplicate list card 11."
+  "audit_2026_12_05": "OpenBot channel attachment 997f2c46-0f99-42b8-a6d6-8cc598be6410 (582493.jpg). 11 list cards checked visually. The featured Umrah and partial card at the screenshot seam duplicate list card 11.",
+  "date_2026_12_06_basis": "Yesterday label on Today tab, assigned to 6 December by user request",
+  "audit_2026_12_06": "OpenBot channel attachment 48fa95d2-1cc9-4013-939f-8d8e94328739 (584256.jpg). 11 list cards checked visually. The featured Umrah duplicates list card 11.",
+  "flag_SO": {
+    "url": "https://flagcdn.com/w160/so.png",
+    "sha256": "11d73d6a7ca7f9285e17a96b1c851c0124ef5ae2e818d85a5f052f0b1dffe6a0"
+  }
 }
