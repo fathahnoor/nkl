@@ -22,6 +22,18 @@ highlights for Indonesia. Entries below record the status at the time of each
 local update.
 
 
+## Winner recap through 7 December 2026
+
+Akira checked screenshot 586090.jpg. It shows one Umrah card from Pakistan
+and ten Zamzam cards from Pakistan (6), Sudan (1), Saudi Arabia (1),
+Afghanistan (1), and Egypt (1). The featured Umrah repeats list card 11.
+A duplicated prize line at the screenshot seam does not add a card.
+The dataset preserves all 396 earlier rows and omits winner names.
+
+The recap covers 407 cards (37 Umrah and 370 Zamzam). Both charts highlight
+Indonesia and rank ties by the latest win date. The screenshot hash is
+recorded in sumber.json.
+
 ## Winner recap through 6 December 2026
 
 Akira checked screenshot 584256.jpg for 6 December. It shows one Umrah card
