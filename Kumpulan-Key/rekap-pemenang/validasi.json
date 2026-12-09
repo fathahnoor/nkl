@@ -1,19 +1,19 @@
 {
-  "source": "kartu-2026-11-01--2026-12-07.json",
-  "source_sha256": "d2b5a33321b75eb9efb091822595cea0adc399cccee674f3786c3807166c26ed",
-  "rows": 407,
-  "unique_source_cards": 407,
+  "source": "kartu-2026-11-01--2026-12-09.json",
+  "source_sha256": "2da25174cd9d9ed3d73f3bae5aa9354a1cf2856a4fb1c834b82cce497cad0875",
+  "rows": 429,
+  "unique_source_cards": 429,
   "totals": {
-    "zamzam": 370,
-    "umrah": 37
+    "zamzam": 390,
+    "umrah": 39
   },
   "umrah_country_totals": {
-    "EG": 10,
+    "EG": 11,
     "PK": 7,
     "ID": 4,
     "BD": 4,
+    "JO": 3,
     "DZ": 3,
-    "JO": 2,
     "TN": 1,
     "MU": 1,
     "NG": 1,
@@ -170,15 +170,23 @@
     "2026-12-07": {
       "umrah": 1,
       "zamzam": 10
+    },
+    "2026-12-08": {
+      "umrah": 1,
+      "zamzam": 10
+    },
+    "2026-12-09": {
+      "umrah": 1,
+      "zamzam": 10
     }
   },
-  "rendered_cells": 1517,
-  "rendered_total": 407,
+  "rendered_cells": 1599,
+  "rendered_total": 429,
   "flag_assets_source": "Prior chart assets retained. The SO, CM, TR, CN, TN, KW, MU and LB flag sources and hashes are recorded in sumber.json. Unknown has no flag.",
   "source_unchanged": true,
-  "chart": "Pemenang-Nusuk-01-November-07-Desember-2026-NKL.png",
-  "chart_sha256": "ab7bc581fad2a4ec86eae2216cac4b95bae3d68a0fada3a174f015cb978620dd",
-  "scope": "Baseline audit99 retained; 297 previously appended cards retained. 11 cards for 7 December verified against 586090.jpg.",
+  "chart": "Pemenang-Nusuk-01-November-09-Desember-2026-NKL.png",
+  "chart_sha256": "0210ca5f0bbec9507a5e09d071cc732b488c18bc5a498a325abe283eac28b2f8",
+  "scope": "Baseline audit99 retained; 308 previously appended cards retained. 22 cards for 8 and 9 December verified against 589960.jpg and 589957.jpg.",
   "theme": "NKL dark navy, teal and lime",
   "palette": [
     "#172c3c",
@@ -191,8 +199,8 @@
   "zamzam_country_codes": [
     "EG",
     "PK",
-    "IN",
     "SA",
+    "IN",
     "BD",
     "YE",
     "SD",
@@ -220,7 +228,7 @@
   ],
   "footer": "Sumber: Aplikasi Nusuk",
   "image_dimensions": [
-    4448,
+    4656,
     4456
   ]
 }
