@@ -31,9 +31,10 @@
     "584256.jpg": "b2b866e997f60009b36f68b0cc86ec56d1f2ec78e3e4b2d68f6b4de10cadc37d",
     "586090.jpg": "fa51ffa382ec83d2a6ab34e68dfe593aa46d17021e6a1880a91e6ae17edd05b0",
     "589960.jpg": "95d2dbf555a56cc7734bcd38fe7b508a5629eecaa49ae571e48686103e08f11d",
-    "589957.jpg": "0fa51e04bee83f2c6bdc14eb9daaa6d36c4e382e6c218f613c6163f3d58fff1d"
+    "589957.jpg": "0fa51e04bee83f2c6bdc14eb9daaa6d36c4e382e6c218f613c6163f3d58fff1d",
+    "591424.jpg": "c62a1637dae93fa6de59396963e3bb3570d09c919cdd046c708a8c8e1b983e70"
   },
-  "new_source_cards": 330,
+  "new_source_cards": 341,
   "excluded": "Featured winner at the top duplicates list card 11, so it is not counted again. Names are omitted. Country values are app labels, not independently verified nationality.",
   "date_11_basis": "Yesterday on screenshot captured 12 November 2026, consistent with the user request.",
   "date_12_basis": "Yesterday on screenshot captured 13 November 2026 at 01:23 WIB, consistent with the user request for 12 November.",
@@ -145,5 +146,11 @@
   "date_2026_12_08_basis": "8 December 2026 printed on card",
   "audit_2026_12_08": "OpenBot channel attachment e8ac4340-a544-40c6-92ed-1673be8448ea (589960.jpg). 11 list cards checked visually.",
   "date_2026_12_09_basis": "Yesterday label on Today tab, assigned to 9 December from the user request and the separate explicitly dated 8 December screenshot",
-  "audit_2026_12_09": "OpenBot channel attachment effe89ff-08fe-4075-a9c6-e35ae0d25ae9 (589957.jpg). 11 list cards checked visually. The featured Umrah duplicates card 11 and counts once."
+  "audit_2026_12_09": "OpenBot channel attachment effe89ff-08fe-4075-a9c6-e35ae0d25ae9 (589957.jpg). 11 list cards checked visually. The featured Umrah duplicates card 11 and counts once.",
+  "date_2026_12_10_basis": "Yesterday label on Today tab, assigned to 10 December by user request",
+  "audit_2026_12_10": "OpenBot channel attachment 25775ba7-86ab-4a77-93cf-1a97efcd7139 (591424.jpg). 11 list cards checked visually. Card 9 has a repeated prize line at the screenshot seam, and the featured Umrah duplicates card 11. Each counts once.",
+  "flag_DE": {
+    "url": "https://flagcdn.com/w160/de.png",
+    "sha256": "ef579f50dd92e3a70b89407c6e1858383cd7a58d7c9e07fccd8afb923b1867ff"
+  }
 }
