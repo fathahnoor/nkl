@@ -32,9 +32,10 @@
     "586090.jpg": "fa51ffa382ec83d2a6ab34e68dfe593aa46d17021e6a1880a91e6ae17edd05b0",
     "589960.jpg": "95d2dbf555a56cc7734bcd38fe7b508a5629eecaa49ae571e48686103e08f11d",
     "589957.jpg": "0fa51e04bee83f2c6bdc14eb9daaa6d36c4e382e6c218f613c6163f3d58fff1d",
-    "591424.jpg": "c62a1637dae93fa6de59396963e3bb3570d09c919cdd046c708a8c8e1b983e70"
+    "591424.jpg": "c62a1637dae93fa6de59396963e3bb3570d09c919cdd046c708a8c8e1b983e70",
+    "593302.jpg": "699d61fb44d5c96844457384a7e60d9cb6b6872d8cbcd6cb42a04ffd811837cb"
   },
-  "new_source_cards": 341,
+  "new_source_cards": 352,
   "excluded": "Featured winner at the top duplicates list card 11, so it is not counted again. Names are omitted. Country values are app labels, not independently verified nationality.",
   "date_11_basis": "Yesterday on screenshot captured 12 November 2026, consistent with the user request.",
   "date_12_basis": "Yesterday on screenshot captured 13 November 2026 at 01:23 WIB, consistent with the user request for 12 November.",
@@ -152,5 +153,7 @@
   "flag_DE": {
     "url": "https://flagcdn.com/w160/de.png",
     "sha256": "ef579f50dd92e3a70b89407c6e1858383cd7a58d7c9e07fccd8afb923b1867ff"
-  }
+  },
+  "date_2026_12_11_basis": "Yesterday label on Today tab, assigned to 11 December by user request",
+  "audit_2026_12_11": "OpenBot channel attachment be3810bc-f413-43e0-b917-30567f41a0da (593302.jpg). 11 list cards checked visually. The featured Umrah duplicates list card 11 and counts once."
 }

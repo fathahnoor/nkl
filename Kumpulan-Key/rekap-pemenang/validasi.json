@@ -1,19 +1,19 @@
 {
-  "source": "kartu-2026-11-01--2026-12-10.json",
-  "source_sha256": "757482a24068bee4c4ff9076320fe321c4149d8cf922c17bff884e79c6f7354e",
-  "rows": 440,
-  "unique_source_cards": 440,
+  "source": "kartu-2026-11-01--2026-12-11.json",
+  "source_sha256": "5c4f5233116088b62b9644eaebce748aa4cd4d61dbe5b0de29b6de098be2dd0e",
+  "rows": 451,
+  "unique_source_cards": 451,
   "totals": {
-    "zamzam": 400,
-    "umrah": 40
+    "zamzam": 410,
+    "umrah": 41
   },
   "umrah_country_totals": {
     "EG": 11,
     "PK": 8,
+    "DZ": 4,
     "ID": 4,
     "BD": 4,
     "JO": 3,
-    "DZ": 3,
     "TN": 1,
     "MU": 1,
     "NG": 1,
@@ -182,15 +182,19 @@
     "2026-12-10": {
       "umrah": 1,
       "zamzam": 10
+    },
+    "2026-12-11": {
+      "umrah": 1,
+      "zamzam": 10
     }
   },
-  "rendered_cells": 1680,
-  "rendered_total": 440,
+  "rendered_cells": 1722,
+  "rendered_total": 451,
   "flag_assets_source": "Prior chart assets retained. The DE, SO, CM, TR, CN, TN, KW, MU and LB flag sources and hashes are recorded in sumber.json. Unknown has no flag.",
   "source_unchanged": true,
-  "chart": "Pemenang-Nusuk-01-November-10-Desember-2026-NKL.png",
-  "chart_sha256": "1152cc9abe3b54f714ac45ba72b3fd11a6a753628c1f5a5dcb86b250f0e0b5aa",
-  "scope": "Baseline audit99 retained; 330 previously appended cards retained. 11 cards for 10 December verified against 591424.jpg.",
+  "chart": "Pemenang-Nusuk-01-November-11-Desember-2026-NKL.png",
+  "chart_sha256": "7ff90e565cdba20926dbff33d46452e40c477dccef6751549607a0ce419a3c53",
+  "scope": "Baseline audit99 retained; 341 previously appended cards retained. 11 cards for 11 December verified against 593302.jpg.",
   "theme": "NKL dark navy, teal and lime",
   "palette": [
     "#172c3c",
@@ -203,8 +207,8 @@
   "zamzam_country_codes": [
     "EG",
     "PK",
-    "SA",
     "IN",
+    "SA",
     "BD",
     "YE",
     "SD",
@@ -233,7 +237,7 @@
   ],
   "footer": "Sumber: Aplikasi Nusuk",
   "image_dimensions": [
-    4760,
+    4864,
     4540
   ]
 }
