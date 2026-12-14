@@ -1,17 +1,17 @@
 {
-  "source": "kartu-2026-11-01--2026-12-13.json",
-  "source_sha256": "fddbb5fc8f39779920116fe17442087fd225f996a6684f87cbe393269a2923e1",
-  "rows": 473,
-  "unique_source_cards": 473,
+  "source": "kartu-2026-11-01--2026-12-14.json",
+  "source_sha256": "31659ef0dc47ae72375cd73eceb7881c928520b0efe78669b77b1223add87395",
+  "rows": 484,
+  "unique_source_cards": 484,
   "totals": {
-    "zamzam": 430,
-    "umrah": 43
+    "zamzam": 440,
+    "umrah": 44
   },
   "umrah_country_totals": {
     "EG": 12,
     "PK": 9,
+    "ID": 5,
     "DZ": 4,
-    "ID": 4,
     "BD": 4,
     "JO": 3,
     "TN": 1,
@@ -194,15 +194,19 @@
     "2026-12-13": {
       "umrah": 1,
       "zamzam": 10
+    },
+    "2026-12-14": {
+      "umrah": 1,
+      "zamzam": 10
     }
   },
-  "rendered_cells": 1806,
-  "rendered_total": 473,
+  "rendered_cells": 1848,
+  "rendered_total": 484,
   "flag_assets_source": "Prior chart assets retained. The DE, SO, CM, TR, CN, TN, KW, MU and LB flag sources and hashes are recorded in sumber.json. Unknown has no flag.",
   "source_unchanged": true,
-  "chart": "Pemenang-Nusuk-01-November-13-Desember-2026-NKL.png",
-  "chart_sha256": "dbe6fb92d61bcc1812b743f75417c281d987ec387df4248b480d1019d6188532",
-  "scope": "Baseline audit99 retained; 363 previously appended cards retained. 11 cards for 13 December verified against 596394.jpg.",
+  "chart": "Pemenang-Nusuk-01-November-14-Desember-2026-NKL.png",
+  "chart_sha256": "b1d9e2760761f9bc905089d932b4fba72730eab736ffcf617fb573e2d40f90f1",
+  "scope": "Baseline audit99 retained; 374 previously appended cards retained. 11 cards for 14 December verified against 598071.jpg.",
   "theme": "NKL dark navy, teal and lime",
   "palette": [
     "#172c3c",
@@ -245,7 +249,7 @@
   ],
   "footer": "Sumber: Aplikasi Nusuk",
   "image_dimensions": [
-    5072,
+    5176,
     4540
   ]
 }
