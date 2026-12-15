@@ -36,9 +36,10 @@
     "593302.jpg": "699d61fb44d5c96844457384a7e60d9cb6b6872d8cbcd6cb42a04ffd811837cb",
     "594655.jpg": "f3a3b3876e79234bd88bff22d53032230a1b5f63f61030b87f03822db217b0bd",
     "596394.jpg": "5c1029537e7b625bf3f20164efae547129a4606e0423c9a6a29a8552b13da8c0",
-    "598071.jpg": "94f342ccdbfc894c106035dd8fd46e458367b53e1211a0aa2b5eb908d9f5de2c"
+    "598071.jpg": "94f342ccdbfc894c106035dd8fd46e458367b53e1211a0aa2b5eb908d9f5de2c",
+    "600210.jpg": "7d03c33821af555f6b49b005a33dbd19b0e27996ee63638f90a98f84db69137f"
   },
-  "new_source_cards": 385,
+  "new_source_cards": 396,
   "excluded": "Featured winner at the top duplicates list card 11, so it is not counted again. Names are omitted. Country values are app labels, not independently verified nationality.",
   "date_11_basis": "Yesterday on screenshot captured 12 November 2026, consistent with the user request.",
   "date_12_basis": "Yesterday on screenshot captured 13 November 2026 at 01:23 WIB, consistent with the user request for 12 November.",
@@ -164,5 +165,7 @@
   "date_2026_12_13_basis": "Yesterday label on Today tab, assigned to 13 December by user request",
   "audit_2026_12_13": "OpenBot channel attachment 0421f9cf-8dc0-4d94-942c-42eac7c86619 (596394.jpg). 11 list cards checked visually. The featured Umrah duplicates list card 11 and counts once.",
   "date_2026_12_14_basis": "Yesterday label on Today tab, assigned to 14 December by user request",
-  "audit_2026_12_14": "OpenBot channel attachment e430d922-61d9-4a5f-afbf-9413a72c638a (598071.jpg). 11 list cards checked visually. The featured Umrah duplicates list card 11 and counts once."
+  "audit_2026_12_14": "OpenBot channel attachment e430d922-61d9-4a5f-afbf-9413a72c638a (598071.jpg). 11 list cards checked visually. The featured Umrah duplicates list card 11 and counts once.",
+  "date_2026_12_15_basis": "Yesterday label on Today tab, assigned to 15 December by user request",
+  "audit_2026_12_15": "600210.jpg. Checked 11 list cards visually. Card 9 displays a dash for country (Unknown). The featured Umrah duplicates card 11 and counts once."
 }
