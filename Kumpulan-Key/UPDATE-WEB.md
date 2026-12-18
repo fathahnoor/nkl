@@ -30,6 +30,11 @@ banners show the Egyptian Umrah winner counted on the second list only.
 Each list includes ten Zamzam cards. Eritrea first appears on 18 December.
 The 506 prior cards plus 22 additions give 48 Umrah and 480 Zamzam cards.
 
+Zamzam by app country label
+
+- 17 December: Pakistan (4), Saudi Arabia (2), India (2), Egypt (2).
+- 18 December: Saudi Arabia (3), Pakistan (3), Egypt (2), Eritrea (1), Sudan (1).
+
 ## Winner recap through 16 December 2026
 
 Screenshot 602130.jpg shows one Umrah card from India and ten Zamzam
