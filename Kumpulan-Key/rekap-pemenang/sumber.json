@@ -38,10 +38,12 @@
     "596394.jpg": "5c1029537e7b625bf3f20164efae547129a4606e0423c9a6a29a8552b13da8c0",
     "598071.jpg": "94f342ccdbfc894c106035dd8fd46e458367b53e1211a0aa2b5eb908d9f5de2c",
     "600210.jpg": "7d03c33821af555f6b49b005a33dbd19b0e27996ee63638f90a98f84db69137f",
-    "602130.jpg": "ef332caec3abe3a312bb0bcb226c920a12d8ef3ad8fee46f80ff636479024cf9"
+    "602130.jpg": "ef332caec3abe3a312bb0bcb226c920a12d8ef3ad8fee46f80ff636479024cf9",
+    "606426.jpg": "43a4f198fd2022837cac7826b13c50bc51b879ed031334b59f05bbace4d6870c",
+    "606424.jpg": "e6ea201977d8aa30f6e934f3a57b23b55058a3d6cb5685f86aa1b66ac718e08c"
   },
-  "new_source_cards": 407,
-  "excluded": "Featured winner at the top duplicates list card 11, so it is not counted again. Names are omitted. Country values are app labels, not independently verified nationality.",
+  "new_source_cards": 429,
+  "excluded": "Featured banners excluded. Only list cards counted. Names omitted. Countries follow app labels and do not establish nationality.",
   "date_11_basis": "Yesterday on screenshot captured 12 November 2026, consistent with the user request.",
   "date_12_basis": "Yesterday on screenshot captured 13 November 2026 at 01:23 WIB, consistent with the user request for 12 November.",
   "audit_12": "../Rekap-Pemenang/Audit-Naoki-20261113/AUDIT-UPDATE-12-NOV.md (outside repository; source evidence retained unchanged)",
@@ -170,5 +172,13 @@
   "date_2026_12_15_basis": "Yesterday label on Today tab, assigned to 15 December by user request",
   "audit_2026_12_15": "600210.jpg. Checked 11 list cards visually. Card 9 displays a dash for country (Unknown). The featured Umrah duplicates card 11 and counts once.",
   "date_2026_12_16_basis": "Yesterday label on Today tab, assigned to 16 December by user request",
-  "audit_2026_12_16": "602130.jpg. Checked 11 list cards visually. The featured Umrah duplicates card 11 and counts once."
+  "audit_2026_12_16": "602130.jpg. Checked 11 list cards visually. The featured Umrah duplicates card 11 and counts once.",
+  "flag_ER": {
+    "url": "https://flagcdn.com/w160/er.png",
+    "sha256": "f637ce61f01279855bad3e7ba15f49fad1e3d2d8957fc39ec23b4878ca9af6c6"
+  },
+  "date_2026_12_17_basis": "17 Dec 2026 on each Previous winners card",
+  "audit_2026_12_17": "606426.jpg. Checked all 11 list cards visually. Both screenshots feature the 18 December Umrah winner, counted only on card 11 of 606424.jpg.",
+  "date_2026_12_18_basis": "Yesterday label on Today tab, assigned to 18 December by user request",
+  "audit_2026_12_18": "606424.jpg. Checked all 11 list cards visually. Both screenshots feature the 18 December Umrah winner, counted only on card 11 of 606424.jpg."
 }

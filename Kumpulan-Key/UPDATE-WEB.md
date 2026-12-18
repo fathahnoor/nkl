@@ -22,6 +22,14 @@ highlights for Indonesia. Entries below record the status at the time of each
 local update.
 
 
+## Winner recap through 18 December 2026
+
+606426.jpg explicitly dates the Indonesian Umrah card to 17 December.
+606424.jpg shows Yesterday, assigned to 18 December per request. Both
+banners show the Egyptian Umrah winner counted on the second list only.
+Each list includes ten Zamzam cards. Eritrea first appears on 18 December.
+The 506 prior cards plus 22 additions give 48 Umrah and 480 Zamzam cards.
+
 ## Winner recap through 16 December 2026
 
 Screenshot 602130.jpg shows one Umrah card from India and ten Zamzam
